@@ -8,11 +8,6 @@ abstract: >-
   How versioned, declarative tariff rule engines—exemplified by the VoltEngine Library—eliminate
   hardcoded SQL/script logic, accelerate UAT sign-off, and guarantee auditability across complex
   prepaid and postpaid electricity tariff slabs.
-distribution:
-  linkedin: "Ready"
-  medium: "Planned"
-  hashnode: "Ready"
-  dev: "Ready"
 ---
 
 ## 1. The Regulatory Translation Gap

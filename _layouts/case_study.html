@@ -34,6 +34,12 @@ body_class: layout-case-study
           {% endfor %}
         </div>
       {% endif %}
+
+      {% if page.pdf_url %}
+        <div style="margin-top: 20px;">
+          <a href="{{ page.pdf_url | relative_url }}" class="btn btn-primary btn-sm" download>Download Mathematical Breakdown (PDF)</a>
+        </div>
+      {% endif %}
     </div>
   </header>
 

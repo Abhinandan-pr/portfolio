@@ -1,41 +1,69 @@
 ---
 layout: default
-title: "Utility Systems Portfolio & Independent Energy Research"
-description: "Portfolio of Abhinandan (Business Analyst — RMS, Smart Metering & Billing Systems) and Utility Intelligence, an independent GitHub-first energy research publication."
+title: "Business Analyst · Utility RMS, Smart Metering & Billing Systems"
+description: "Professional portfolio, case studies, and industry research by Abhinandan — Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM), and utility billing."
 ---
 
 <section class="hero-section">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="section-eyebrow">Abhinandan · Utility Intelligence</p>
+      <p class="section-eyebrow">Business Analyst · Utility RMS &amp; Smart Metering</p>
       <h1 class="hero-title">Translating utility regulations into resilient billing &amp; smart metering systems.</h1>
       <p class="hero-lead">
-        Business Analyst specializing in Revenue Management Systems (RMS), Advanced Metering Infrastructure (AMI),
-        and end-to-end product delivery—having supported <strong>1.35M+ electricity consumers</strong> at pilot go-live
-        and architected the <strong>VoltEngine</strong> billing library.
+        Business Analyst specializing in <strong>Revenue Management Systems (RMS)</strong>,
+        <strong>Smart Metering (AMI/MDM)</strong>, and end-to-end SDLC delivery—supporting
+        <strong>1.35M+ electricity consumers</strong> at pilot go-live and leading development
+        of the <strong>VoltEngine</strong> automated billing library.
       </p>
       <div class="hero-cta-row">
-        <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">Explore Portfolio &amp; Resume</a>
-        <a href="{{ '/research/' | relative_url }}" class="btn btn-secondary">Read Utility Intelligence</a>
-        <a href="{{ site.data.profile.resume_pdf | relative_url }}" class="btn btn-secondary" download>Download PDF Resume</a>
+        <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">View Full Portfolio &amp; Resume</a>
+        <a href="{{ '/case-studies/' | relative_url }}" class="btn btn-secondary">Explore Case Studies</a>
+        <a href="{{ site.data.profile.resume_pdf | relative_url }}" class="btn btn-secondary" download>Download Resume (PDF)</a>
       </div>
       <div class="hero-meta-bar">
         <span>Patna, Bihar, India</span>
         <span>·</span>
         <span>Fluentgrid Limited (RMS)</span>
         <span>·</span>
-        <span>Canonical GitHub-First Archive</span>
+        <span>MBA (Finance) · PMI CAPM Candidate</span>
       </div>
     </div>
 
     <div class="hero-visual">
-      <figure class="hero-visual-frame">
-        <img src="{{ '/assets/images/utility-grid-editorial.jpg' | relative_url }}" alt="Editorial architectural illustration of power transmission grid and smart meter telemetry" loading="eager">
-        <figcaption class="hero-visual-caption">
-          <span>Grid Telemetry → MDM → RMS</span>
-          <span>Utility Intelligence</span>
-        </figcaption>
-      </figure>
+      <aside class="hero-dossier-card" aria-label="Executive profile summary">
+        <div class="dossier-head">
+          <span class="dossier-kicker">Executive Profile</span>
+          <span class="dossier-status">Open to Utility BA &amp; Product Roles</span>
+        </div>
+
+        <dl class="dossier-list">
+          <div class="dossier-row">
+            <dt>Current Role</dt>
+            <dd>Junior Business Analyst · Fluentgrid Limited</dd>
+          </div>
+          <div class="dossier-row">
+            <dt>Core Domain</dt>
+            <dd>Government Utility RMS, Prepaid/Postpaid Billing &amp; AMI</dd>
+          </div>
+          <div class="dossier-row">
+            <dt>Flagship Scale</dt>
+            <dd>1.35M+ Electricity Consumers Supported at Pilot Go-Live</dd>
+          </div>
+          <div class="dossier-row">
+            <dt>Technical Lead</dt>
+            <dd>VoltEngine Library (Tariff &amp; Billing Validation Engine)</dd>
+          </div>
+          <div class="dossier-row">
+            <dt>Education</dt>
+            <dd>MBA — Finance · Google Data Analytics · PMI CAPM (2026)</dd>
+          </div>
+        </dl>
+
+        <div class="dossier-actions">
+          <a href="mailto:{{ site.data.profile.email }}" class="dossier-link">{{ site.data.profile.email }}</a>
+          <a href="{{ '/portfolio/experience/' | relative_url }}" class="dossier-link">Experience →</a>
+        </div>
+      </aside>
     </div>
   </div>
 </section>
@@ -56,52 +84,11 @@ description: "Portfolio of Abhinandan (Business Analyst — RMS, Smart Metering 
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-eyebrow">Latest Publications</p>
-        <h2 class="section-title">Featured Articles &amp; Field Analysis</h2>
-        <p class="section-sub">Canonical research and technical analysis published first on GitHub Pages and selectively distributed across industry channels.</p>
+        <p class="section-eyebrow">Career Track Record</p>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-sub">End-to-end BRD/FRD ownership, UAT leadership, and agile project delivery across enterprise utility operations.</p>
       </div>
-      <a href="{{ '/articles/' | relative_url }}" class="section-link">All articles →</a>
-    </div>
-
-    <div class="cards-grid-2">
-      {% for item in site.posts limit: 2 %}
-        {% include article_card.html item=item %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="home-section">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="section-eyebrow">Utility Intelligence Journal</p>
-        <h2 class="section-title">Research Papers &amp; Case Studies</h2>
-        <p class="section-sub">Structured technical papers and real-world RMS/AMI case studies bridging tariff policy, data engineering, and utility operations.</p>
-      </div>
-      <a href="{{ '/research/' | relative_url }}" class="section-link">Browse research →</a>
-    </div>
-
-    <div class="cards-grid-3">
-      {% for item in site.research limit: 2 %}
-        {% include article_card.html item=item %}
-      {% endfor %}
-      {% for item in site.case_studies limit: 1 %}
-        {% include article_card.html item=item %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="home-section">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="section-eyebrow">Professional Track Record</p>
-        <h2 class="section-title">Experience &amp; Technical Systems</h2>
-        <p class="section-sub">Full-time delivery across large-scale government utility RMS deployments, agile analytics, and automated billing software.</p>
-      </div>
-      <a href="{{ '/portfolio/experience/' | relative_url }}" class="section-link">Full career timeline →</a>
+      <a href="{{ '/portfolio/experience/' | relative_url }}" class="section-link">Full experience →</a>
     </div>
 
     <div class="exp-stack">
@@ -132,16 +119,61 @@ description: "Portfolio of Abhinandan (Business Analyst — RMS, Smart Metering 
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-eyebrow">Publishing Architecture</p>
-        <h2 class="section-title">GitHub-First, Multi-Platform Ecosystem</h2>
-        <p class="section-sub">Every paper and article lives in version-controlled Markdown here first, reviewed via Pull Request, deployed via GitHub Actions, and syndicated with canonical attribution.</p>
+        <p class="section-eyebrow">Applied Delivery</p>
+        <h2 class="section-title">Case Studies &amp; Technical Systems</h2>
+        <p class="section-sub">Real-world implementations spanning large-scale RMS rollout, prepaid validation, and solar net-metering reconciliation.</p>
       </div>
-      <a href="{{ '/ecosystem/' | relative_url }}" class="section-link">Inspect pipeline →</a>
+      <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
     </div>
 
-    <figure class="diagram-card">
-      <img src="{{ '/assets/diagrams/ecosystem-architecture.svg' | relative_url }}" alt="Utility Intelligence GitHub-first multi-platform publishing ecosystem diagram" loading="lazy">
-      <figcaption>Single source of truth in GitHub → PR review gate → Automated GitHub Pages build → Canonical distribution to LinkedIn, Medium, Hashnode, DEV, and Substack.</figcaption>
-    </figure>
+    <div class="cards-grid-2">
+      {% for item in site.case_studies %}
+        {% include article_card.html item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-eyebrow">Utility Intelligence</p>
+        <h2 class="section-title">Selected Articles &amp; Research Papers</h2>
+        <p class="section-sub">Technical analyses and functional specifications on smart metering architecture, tariff engines, and regulatory billing.</p>
+      </div>
+      <a href="{{ '/articles/' | relative_url }}" class="section-link">All articles →</a>
+    </div>
+
+    <div class="cards-grid-2">
+      {% for item in site.posts limit: 2 %}
+        {% include article_card.html item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-eyebrow">Capabilities</p>
+        <h2 class="section-title">Core Competencies &amp; Toolkit</h2>
+      </div>
+      <a href="{{ '/portfolio/skills/' | relative_url }}" class="section-link">Full skills matrix →</a>
+    </div>
+
+    <div class="comp-grid">
+      {% for group in site.data.profile.competencies %}
+        <div class="comp-card">
+          <h3>{{ group.group }}</h3>
+          <div class="tag-list">
+            {% for item in group.items %}
+              <span class="tag-chip">{{ item }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
   </div>
 </section>

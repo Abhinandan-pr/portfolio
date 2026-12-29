@@ -8,11 +8,6 @@ abstract: >-
   An operational and functional specification for managing daily prepaid balance deductions,
   non-working-hour disconnection protection, emergency credit limits, and automated reconnection
   SLAs in government utility smart metering deployments.
-distribution:
-  linkedin: "Ready"
-  medium: "Canonical Import Ready"
-  hashnode: "Planned"
-  dev: "Planned"
 ---
 
 ## 1. Executive Context

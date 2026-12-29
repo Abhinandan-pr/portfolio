@@ -89,6 +89,30 @@ permalink: /portfolio/
   {% endfor %}
 </div>
 
+<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Featured Architectural Study</h2>
+<article class="exp-card" style="margin-bottom: 36px;">
+  <div class="exp-head">
+    <div>
+      <h3 class="exp-role">The Architecture of Smart Billing: Daily ToD vs. Daily Flat Rate</h3>
+      <p class="exp-company">VoltEngine Smart Prepaid Billing Architecture · 300 Units / 2kW Profile</p>
+    </div>
+    <div class="exp-period">
+      <div>Audited Liability: ₹1,913.30</div>
+      <div>Case 1 vs. Case 2 Study</div>
+    </div>
+  </div>
+  <p style="color: var(--ink-secondary); margin: 0 0 14px;">
+    Two-case mathematical and architectural comparison demonstrating how daily Time-of-Day (ToD) billing
+    (₹1,914.00 deducted, ₹0.70 credit true-up) compares against daily Flat Rate deduction with monthly
+    ToD settlement (₹1,826.00 deducted, ₹87.30 debit true-up) across consumer wallet stability, server
+    compute OpEx, and subsidy audit precision.
+  </p>
+  <div class="hero-cta-row" style="margin-bottom: 0;">
+    <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-primary btn-sm">Read Full Architectural Breakdown →</a>
+    <a href="{{ '/assets/docs/Smart_Billing_Daily_ToD_vs_Flat_Rate_VoltEngine.pdf' | relative_url }}" class="btn btn-secondary btn-sm" download>Download Study (PDF)</a>
+  </div>
+</article>
+
 <h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Education &amp; Certifications</h2>
 <div class="cards-grid-2">
   {% for edu in site.data.profile.education_certifications %}

@@ -5,7 +5,7 @@ location: "Patna, Bihar, India"
 email: "abhinandanroy165@gmail.com"
 phone: "+91-7979960227"
 github_url: "https://github.com/Abhinandan-pr"
-linkedin_url: "" # Add your LinkedIn URL here when ready
+linkedin_url: "" # Add your LinkedIn profile URL (e.g. https://www.linkedin.com/in/your-handle/)
 resume_pdf: "/assets/docs/Abhinandan_Business_Analyst_Resume.pdf"
 
 summary: >-
@@ -80,7 +80,7 @@ experience:
 
 projects:
   - name: "VoltEngine Library"
-    role: "Lead Developer & Architect"
+    role: "Lead Developer"
     status: "Production Library"
     summary: >-
       Architected and deployed an automated utility billing engine handling complex prepaid and
@@ -95,22 +95,22 @@ projects:
       - "SQL"
       - "Tariff Rule Engine"
       - "Billing QA Automation"
-  - name: "Utility Intelligence Publishing Ecosystem"
-    role: "Founder & Systems Architect"
-    status: "Active Platform"
+  - name: "Government Utility RMS Module & Pilot Rollout"
+    role: "Business Analyst & Module Owner"
+    status: "1.35M+ Consumers Live"
     summary: >-
-      GitHub-first research and publishing infrastructure powering canonical Markdown publications,
-      automated PR-gated AI drafting, SVG architecture diagrams, and multi-platform distribution
-      drafts for Medium, LinkedIn, Hashnode, and DEV.
+      Owned end-to-end functional delivery of a core Revenue Management System (RMS) module—from
+      BRD/FRD specification and UAT sign-off through field onboarding and post-launch optimization
+      for over 1.35M electricity consumers.
     capabilities:
-      - "Canonical Markdown source of truth on GitHub Pages"
-      - "AI research & article drafting via PR review gate"
-      - "Cross-platform canonical-attributed distribution generator"
+      - "Regulatory tariff & billing workflow translation (BRD/FRD)"
+      - "Cross-functional UAT execution with QA, product & field teams"
+      - "Live adoption blocker triage & field-data usability optimization"
     stack:
-      - "Jekyll"
-      - "GitHub Actions"
-      - "Python"
-      - "SEO & Sitemap"
+      - "RMS"
+      - "Smart Metering"
+      - "UAT"
+      - "SQL & Jira"
 
 education_certifications:
   - title: "Certified Associate in Project Management (CAPM)"
