@@ -126,8 +126,8 @@ description: "Professional portfolio, case studies, and industry research by Abh
       <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
     </div>
 
-    <div class="cards-grid-3">
-      {% for item in site.case_studies limit: 3 %}
+    <div class="cards-grid-2">
+      {% for item in site.case_studies %}
         {% include article_card.html item=item %}
       {% endfor %}
     </div>
