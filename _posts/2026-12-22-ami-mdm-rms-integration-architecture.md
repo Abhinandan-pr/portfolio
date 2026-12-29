@@ -10,14 +10,6 @@ tags:
   - "RMS"
   - "Meter-to-Cash"
   - "UAT"
-cover_image: "/assets/images/ami-telemetry-editorial.jpg"
-cover_alt: "Smart meters streaming telemetry to a central Meter Data Management and Revenue Management hub"
-cover_caption: "Resilient meter-to-cash operations depend on strict separation of concerns between HES, MDM, and RMS."
-distribution:
-  linkedin: "Ready"
-  medium: "Canonical Import Ready"
-  hashnode: "Ready"
-  dev: "Ready"
 ---
 
 ## Why Meter-to-Cash Fails at Scale

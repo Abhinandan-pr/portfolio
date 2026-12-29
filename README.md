@@ -1,21 +1,11 @@
-# Abhinandan · Utility Intelligence
+# Abhinandan · Utility Systems Portfolio & Research
 
-**GitHub-first professional portfolio & independent utility systems research publication** focused on Revenue Management Systems (RMS), Smart Metering (AMI/MDM), prepaid/postpaid billing, and solar net-metering.
+Professional portfolio, case studies, and independent technical research by **Abhinandan** — Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM), prepaid/postpaid utility billing, and end-to-end SDLC delivery.
 
-## Architecture Overview
+Live site: [https://abhinandan-pr.github.io/portfolio/](https://abhinandan-pr.github.io/portfolio/)
 
-1. **Canonical Source of Truth:** All portfolio data (`_data/profile.yml`), articles (`_posts/`), structured research papers (`_research/`), and case studies (`_case_studies/`) live in version-controlled Markdown & YAML.
-2. **PR-Gated AI Workflow:** Python scripts (`scripts/ai_research.py`, `scripts/generate_article.py`) synthesize research briefs and open Pull Requests via `.github/workflows/ai-draft-pr.yml` for human review prior to merge.
-3. **Automated Build & Deploy:** Merging to `main` triggers `.github/workflows/deploy.yml` to build the Jekyll site (with SEO tags, sitemap, RSS feed, and client-side search index) and deploy to GitHub Pages.
-4. **Canonical Multi-Platform Distribution:** `scripts/distribution.py` produces ready-to-publish drafts for LinkedIn, Medium, Hashnode, DEV Community, and Substack with canonical attribution pointing back to GitHub Pages.
+## Contents
 
-## Local Development
-
-```bash
-bundle install
-bundle exec jekyll serve --livereload
-```
-
-## AI & Distribution Scripts
-
-See [scripts/README.md](scripts/README.md) for usage instructions.
+- **Portfolio & Resume (`portfolio/`)**: Career history at Fluentgrid Limited (1.35M+ electricity consumers at Pilot Go-Live) and Mitt Arv, VoltEngine Library, competencies, education, and certifications.
+- **Case Studies (`_case_studies/`)**: Applied field studies across government utility RMS rollout, prepaid billing validation, and solar net-metering reconciliation.
+- **Research & Articles (`_research/`, `_posts/`)**: Technical papers and articles on smart metering, tariff engines, and meter-to-cash integration.

@@ -1,9 +1,9 @@
-title: "Abhinandan · Utility Intelligence"
-tagline: "Utility Billing Systems, Smart Metering & Independent Energy Research"
+title: "Abhinandan · Utility Systems Portfolio & Research"
+tagline: "Business Analyst · Revenue Management Systems (RMS), Smart Metering & Billing Architecture"
 description: >-
-  Personal portfolio and independent research publication by Abhinandan —
-  Business Analyst specializing in Revenue Management Systems (RMS),
-  Smart Metering (AMI/MDM), prepaid/postpaid utility billing, and solar net-metering.
+  Professional portfolio, case studies, and domain research by Abhinandan —
+  Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM),
+  prepaid/postpaid billing, and end-to-end utility product delivery.
 url: "https://abhinandan-pr.github.io"
 baseurl: "/portfolio"
 lang: "en-IN"
@@ -67,14 +67,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
-  - scripts/
-  - distribution_drafts/
-  - drafts/
   - vendor/
   - .venv/
-  - __pycache__/
-  - "*.py"
-  - "*.pyc"
 
 sass:
   style: compressed

@@ -10,14 +10,6 @@ tags:
   - "Solar Net-Metering"
   - "Prepaid Billing"
   - "Tariff Logic"
-cover_image: "/assets/images/solar-billing-editorial.jpg"
-cover_alt: "Bidirectional solar net-metering flow between rooftop solar panels, smart digital meter, and distribution substation"
-cover_caption: "Bidirectional import/export energy flows require synchronized MDM register framing and RMS settlement ledgers."
-distribution:
-  linkedin: "Ready"
-  medium: "Canonical Import Ready"
-  hashnode: "Technical Draft Ready"
-  dev: "Pending"
 ---
 
 ## Problem Statement
