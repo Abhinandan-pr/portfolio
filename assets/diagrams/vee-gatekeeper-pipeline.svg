@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="vee-title vee-desc">
+  <title id="vee-title">Pre-Billing VEE Gatekeeper &amp; Anomaly Detection Pipeline</title>
+  <desc id="vee-desc">4-stage sequential pipeline between HES/MDM ingestion and RMS Daily Billing Engine: Stage 1 Ingestion and Master Data Enrichment, Stage 2 Layer 1 Deterministic Rules, Stage 3 Layer 2 ML Anomaly Classifier with DT Peer Context, Stage 4 Decision Gate, Auto-Estimation, and Triage Queue.</desc>
+  <defs>
+    <marker id="vee-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F4C81"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="320" rx="14" fill="#F9F8F4" stroke="#E4E2DA" stroke-width="1.5"/>
+
+  <!-- Stage 1 -->
+  <rect x="24" y="54" width="200" height="200" rx="10" fill="#FFFFFF" stroke="#D5D2C8" stroke-width="1.5"/>
+  <rect x="24" y="54" width="200" height="34" rx="10" fill="#43505E"/>
+  <rect x="24" y="76" width="200" height="12" fill="#43505E"/>
+  <text x="124" y="76" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">STAGE 1 · INGESTION</text>
+  <text x="40" y="114" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#131A22">HES/MDM + Master Data</text>
+  <text x="40" y="136" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• Raw Daily kWh Reads</text>
+  <text x="40" y="154" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• Sanctioned Load &amp; MF</text>
+  <text x="40" y="172" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• Meter Swap History</text>
+  <text x="40" y="190" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• DT Peer Load Context</text>
+  <text x="40" y="208" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• Prepaid Wallet Balance</text>
+  <rect x="40" y="222" width="168" height="22" rx="4" fill="#F1EFE8"/>
+  <text x="124" y="237" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#43505E">Immutable Raw Store</text>
+
+  <line x1="224" y1="154" x2="254" y2="154" stroke="#0F4C81" stroke-width="2" marker-end="url(#vee-arr)"/>
+
+  <!-- Stage 2 -->
+  <rect x="258" y="54" width="206" height="200" rx="10" fill="#FFFFFF" stroke="#D5D2C8" stroke-width="1.5"/>
+  <rect x="258" y="54" width="206" height="34" rx="10" fill="#C97A16"/>
+  <rect x="258" y="76" width="206" height="12" fill="#C97A16"/>
+  <text x="361" y="76" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">STAGE 2 · LAYER 1 RULES</text>
+  <text x="274" y="114" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#131A22">Deterministic Hard Checks</text>
+  <text x="274" y="136" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">VEE-01 Physical Load Cap</text>
+  <text x="274" y="154" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">VEE-02 Negative Delta</text>
+  <text x="274" y="172" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">VEE-03 Meter-Swap Window</text>
+  <text x="274" y="190" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">VEE-04 Stuck/Frozen Meter</text>
+  <text x="274" y="208" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">VEE-05 Comms Catch-Up</text>
+  <rect x="274" y="222" width="174" height="22" rx="4" fill="#FDF4E6"/>
+  <text x="361" y="237" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#A15D0B">Zero-ML Fast Intercept</text>
+
+  <line x1="464" y1="154" x2="494" y2="154" stroke="#0F4C81" stroke-width="2" marker-end="url(#vee-arr)"/>
+
+  <!-- Stage 3 -->
+  <rect x="498" y="54" width="210" height="200" rx="10" fill="#FFFFFF" stroke="#0E746D" stroke-width="1.75"/>
+  <rect x="498" y="54" width="210" height="34" rx="10" fill="#0E746D"/>
+  <rect x="498" y="76" width="210" height="12" fill="#0E746D"/>
+  <text x="603" y="76" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">STAGE 3 · LAYER 2 ML</text>
+  <text x="514" y="114" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#131A22">Grey-Area Anomaly Model</text>
+  <text x="514" y="136" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• 7d / 30d / 90d Baseline</text>
+  <text x="514" y="154" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• DT Peer Median Ratio</text>
+  <text x="514" y="172" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• Comms Gap &amp; Calendar</text>
+  <text x="514" y="190" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• GENUINE vs. FAULT</text>
+  <text x="514" y="208" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B5866">• Human Reason Codes</text>
+  <rect x="514" y="222" width="178" height="22" rx="4" fill="#EAF5F4"/>
+  <text x="603" y="237" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#0E746D">On-Prem Tabular ML</text>
+
+  <line x1="708" y1="154" x2="738" y2="154" stroke="#0F4C81" stroke-width="2" marker-end="url(#vee-arr)"/>
+
+  <!-- Stage 4 -->
+  <rect x="742" y="42" width="194" height="224" rx="10" fill="#131A22"/>
+  <text x="839" y="72" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#E8A838">STAGE 4 · DECISION GATE</text>
+  <rect x="758" y="88" width="162" height="50" rx="6" fill="#1E2B38" stroke="#4CC2B8" stroke-width="1"/>
+  <text x="839" y="109" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#4CC2B8">VALIDATED</text>
+  <text x="839" y="127" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#C4CED8">→ RMS Normal Deduction</text>
+
+  <rect x="758" y="150" width="162" height="62" rx="6" fill="#1E2B38" stroke="#E8A838" stroke-width="1"/>
+  <text x="839" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#E8A838">HELD_ESTIMATED</text>
+  <text x="839" y="187" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#C4CED8">Quarantine Raw Read</text>
+  <text x="839" y="202" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10" fill="#C4CED8">Send Safe Provisional Est.</text>
+
+  <text x="839" y="240" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#EAEFF4">+ Root-Cause Triage Queue</text>
+  <text x="839" y="255" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#89B9E6">Prevents False RCDC</text>
+
+  <text x="480" y="298" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#687584">Pre-Billing VEE Gatekeeper · Real-Time / Batch Isolation Before Wallet Deduction</text>
+</svg>

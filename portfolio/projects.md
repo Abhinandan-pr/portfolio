@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Technical Projects & Systems"
-eyebrow: "Portfolio · Engineering & Automation"
-description: "Production billing automation and open publishing systems built to eliminate manual processing overhead and maintain canonical research ownership."
+eyebrow: "Portfolio · Engineering & Delivery"
+description: "Production billing automation and government utility RMS delivery backed by formal requirements and mathematical validation studies."
 permalink: /portfolio/projects/
 ---
 
@@ -34,5 +34,5 @@ permalink: /portfolio/projects/
 <div class="hero-cta-row" style="margin-top: 32px;">
   <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-primary">VoltEngine Study: Daily ToD vs. Daily Flat Rate →</a>
   <a href="{{ '/assets/docs/Smart_Billing_Daily_ToD_vs_Flat_Rate_VoltEngine.pdf' | relative_url }}" class="btn btn-secondary" download>Download Breakdown (PDF)</a>
-  <a href="{{ '/research/billing/regulatory-tariff-to-billing-engine/' | relative_url }}" class="btn btn-secondary">Tariff Engine Architecture Paper →</a>
+  <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-secondary">VEE Gatekeeper BRD/PRD &amp; ML Demo →</a>
 </div>

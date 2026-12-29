@@ -28,6 +28,7 @@ permalink: /portfolio/experience/
   {% endfor %}
 </div>
 
-<div style="margin-top: 32px;">
-  <a href="{{ '/case-studies/rms-go-live-1-35m-consumers/' | relative_url }}" class="btn btn-primary">Read the 1.35M+ Consumer RMS Go-Live Case Study →</a>
+<div class="hero-cta-row" style="margin-top: 32px;">
+  <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-primary">Explore Pre-Billing VEE Gatekeeper (BRD, PRD &amp; Demo) →</a>
+  <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-secondary">Read Daily ToD vs. Flat Rate Study →</a>
 </div>

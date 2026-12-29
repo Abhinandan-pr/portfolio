@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Business Analyst · Utility RMS, Smart Metering & Billing Systems"
-description: "Professional portfolio, case studies, and industry research by Abhinandan — Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM), and utility billing."
+description: "Professional portfolio and case studies by Abhinandan — Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM), and utility billing."
 ---
 
 <section class="hero-section">
@@ -84,6 +84,25 @@ description: "Professional portfolio, case studies, and industry research by Abh
   <div class="container">
     <div class="section-head">
       <div>
+        <p class="section-eyebrow">Authored Case Studies</p>
+        <h2 class="section-title">Architectural Studies &amp; Live Gatekeeper Demo</h2>
+        <p class="section-sub">Real-world smart billing and pre-billing VEE work—including a live interactive ML anomaly gatekeeper simulator, BRD/PRD, and downloadable financial breakdown.</p>
+      </div>
+      <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
+    </div>
+
+    <div class="cards-grid-2">
+      {% for item in site.case_studies %}
+        {% include article_card.html item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="container">
+    <div class="section-head">
+      <div>
         <p class="section-eyebrow">Career Track Record</p>
         <h2 class="section-title">Professional Experience</h2>
         <p class="section-sub">End-to-end BRD/FRD ownership, UAT leadership, and agile project delivery across enterprise utility operations.</p>
@@ -110,44 +129,6 @@ description: "Professional portfolio, case studies, and industry research by Abh
             {% endfor %}
           </ul>
         </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="home-section">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="section-eyebrow">Applied Delivery</p>
-        <h2 class="section-title">Case Studies &amp; Technical Systems</h2>
-        <p class="section-sub">Real-world implementations spanning large-scale RMS rollout, prepaid validation, and solar net-metering reconciliation.</p>
-      </div>
-      <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
-    </div>
-
-    <div class="cards-grid-2">
-      {% for item in site.case_studies %}
-        {% include article_card.html item=item %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="home-section">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="section-eyebrow">Utility Intelligence</p>
-        <h2 class="section-title">Selected Articles &amp; Research Papers</h2>
-        <p class="section-sub">Technical analyses and functional specifications on smart metering architecture, tariff engines, and regulatory billing.</p>
-      </div>
-      <a href="{{ '/articles/' | relative_url }}" class="section-link">All articles →</a>
-    </div>
-
-    <div class="cards-grid-2">
-      {% for item in site.posts limit: 2 %}
-        {% include article_card.html item=item %}
       {% endfor %}
     </div>
   </div>

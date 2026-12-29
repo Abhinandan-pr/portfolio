@@ -17,8 +17,6 @@
           <span>·</span>
           <a href="{{ site.data.profile.linkedin_url }}" target="_blank" rel="noopener">LinkedIn</a>
         {% endif %}
-        <span>·</span>
-        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       </div>
     </div>
 
@@ -32,20 +30,19 @@
     </div>
 
     <div class="footer-col">
-      <h4>Research Domains</h4>
+      <h4>Case Studies</h4>
       <ul>
-        {% for item in site.data.navigation.footer_research %}
+        {% for item in site.data.navigation.footer_case_studies %}
           <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
         {% endfor %}
       </ul>
     </div>
 
     <div class="footer-col">
-      <h4>Publications</h4>
+      <h4>Credentials</h4>
       <ul>
-        <li><a href="{{ '/articles/' | relative_url }}">Technical Articles</a></li>
-        <li><a href="{{ '/research/' | relative_url }}">Research Papers</a></li>
-        <li><a href="{{ '/case-studies/' | relative_url }}">Case Studies</a></li>
+        <li><a href="{{ '/portfolio/certifications/' | relative_url }}">Education &amp; CAPM</a></li>
+        <li><a href="{{ '/portfolio/skills/' | relative_url }}">Skills &amp; Domain Matrix</a></li>
         <li><a href="{{ site.data.profile.resume_pdf | relative_url }}" download>Download Resume (PDF)</a></li>
       </ul>
     </div>
@@ -53,6 +50,6 @@
 
   <div class="container footer-bottom">
     <p>&copy; {{ 'now' | date: "%Y" }} {{ site.data.profile.name }} · {{ site.data.profile.location }}.</p>
-    <p class="footer-note">Utility Systems Portfolio &amp; Research</p>
+    <p class="footer-note">Utility Systems Portfolio &amp; Case Studies</p>
   </div>
 </footer>
