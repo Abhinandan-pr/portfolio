@@ -1,0 +1,47 @@
+- title: "Daily Billing Architecture for Solar Net-Metered Consumers"
+  type: "Article & Paper"
+  domain: "Renewable Energy & Billing"
+  date: "2026-12-29"
+  url: "/articles/2026/12/29/daily-billing-solar-net-metering/"
+  canonical: true
+  distribution:
+    linkedin: "Ready"
+    medium: "Canonical Import Ready"
+    hashnode: "Technical Draft Ready"
+    dev: "Pending"
+
+- title: "AMI, MDM & RMS Integration: Designing Fault-Tolerant Meter-to-Cash Pipelines"
+  type: "Article"
+  domain: "Smart Metering & Utility Architecture"
+  date: "2026-12-22"
+  url: "/articles/2026/12/22/ami-mdm-rms-integration-architecture/"
+  canonical: true
+  distribution:
+    linkedin: "Ready"
+    medium: "Canonical Import Ready"
+    hashnode: "Ready"
+    dev: "Ready"
+
+- title: "Bridging Regulatory Tariff Orders to Production Billing Engines (VoltEngine Pattern)"
+  type: "Research Paper"
+  domain: "Billing & Tariff Systems"
+  date: "2026-12-18"
+  url: "/research/billing/regulatory-tariff-to-billing-engine/"
+  canonical: true
+  distribution:
+    linkedin: "Ready"
+    medium: "Planned"
+    hashnode: "Ready"
+    dev: "Ready"
+
+- title: "Smart Prepaid Metering Reconciliation: Handling Disconnection Thresholds & Grace Windows"
+  type: "Research Paper"
+  domain: "Smart Metering"
+  date: "2026-12-10"
+  url: "/research/smart-metering/prepaid-reconciliation-grace-windows/"
+  canonical: true
+  distribution:
+    linkedin: "Ready"
+    medium: "Canonical Import Ready"
+    hashnode: "Planned"
+    dev: "Planned"

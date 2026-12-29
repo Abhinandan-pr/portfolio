@@ -1,0 +1,51 @@
+---
+layout: null
+---
+[
+  {% for post in site.posts %}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "type": "Article",
+    "domain": {{ post.categories | join: ", " | jsonify }},
+    "description": {{ post.subtitle | default: post.description | default: "" | jsonify }},
+    "content": {{ post.content | strip_html | truncatewords: 120 | jsonify }}
+  },
+  {% endfor %}
+  {% for item in site.research %}
+  {
+    "title": {{ item.title | jsonify }},
+    "url": {{ item.url | relative_url | jsonify }},
+    "type": "Research Paper",
+    "domain": {{ item.domain | default: "Research" | jsonify }},
+    "description": {{ item.abstract | default: "" | truncate: 160 | jsonify }},
+    "content": {{ item.content | strip_html | truncatewords: 120 | jsonify }}
+  },
+  {% endfor %}
+  {% for item in site.case_studies %}
+  {
+    "title": {{ item.title | jsonify }},
+    "url": {{ item.url | relative_url | jsonify }},
+    "type": "Case Study",
+    "domain": {{ item.sector | default: "Case Study" | jsonify }},
+    "description": {{ item.summary | default: "" | jsonify }},
+    "content": {{ item.content | strip_html | truncatewords: 120 | jsonify }}
+  },
+  {% endfor %}
+  {
+    "title": "Experience & RMS Delivery — Abhinandan",
+    "url": {{ "/portfolio/experience/" | relative_url | jsonify }},
+    "type": "Portfolio",
+    "domain": "Fluentgrid · Mitt Arv",
+    "description": "Junior Business Analyst owning RMS modules and 1.35M+ consumer Pilot Go-Live.",
+    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Analysis"
+  },
+  {
+    "title": "VoltEngine Library & Utility Projects",
+    "url": {{ "/portfolio/projects/" | relative_url | jsonify }},
+    "type": "Portfolio",
+    "domain": "Billing Engine",
+    "description": "Automated utility billing engine handling prepaid, postpaid, and tariff slab validations.",
+    "content": "VoltEngine Library Lead Developer prepaid postpaid billing tariff validation Utility Intelligence"
+  }
+]

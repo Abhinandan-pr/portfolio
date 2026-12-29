@@ -1,0 +1,39 @@
+name: Validate Content & Jekyll Build
+
+on:
+  pull_request:
+    branches: ["main"]
+  push:
+    branches-ignore: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Python scripts and Markdown frontmatter
+        run: |
+          python3 -m py_compile scripts/ai_research.py scripts/generate_article.py scripts/distribution.py
+          python3 scripts/generate_article.py --validate
+
+      - name: Setup Ruby and install gems
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+          bundler-cache: true
+
+      - name: Test Jekyll production build
+        env:
+          JEKYLL_ENV: production
+        run: |
+          bundle exec jekyll build

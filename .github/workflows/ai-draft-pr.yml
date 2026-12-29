@@ -1,0 +1,74 @@
+name: AI Research Draft PR
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Research topic or article title"
+        required: true
+        type: string
+      domain:
+        description: "Domain category"
+        required: true
+        default: "Smart Metering"
+        type: choice
+        options:
+          - "Smart Metering"
+          - "Billing & Tariffs"
+          - "Renewable Energy"
+          - "Utility Architecture"
+      kind:
+        description: "Target publication type"
+        required: true
+        default: "post"
+        type: choice
+        options:
+          - "post"
+          - "research"
+          - "case_study"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft_pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate research brief, Jekyll article, and distribution drafts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python3 scripts/ai_research.py --topic "${{ inputs.topic }}" --domain "${{ inputs.domain }}" --out drafts/latest_brief.json
+          python3 scripts/generate_article.py --brief drafts/latest_brief.json --kind "${{ inputs.kind }}"
+          python3 scripts/distribution.py --all
+          python3 scripts/generate_article.py --validate
+
+      - name: Open Pull Request for Human Review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "docs(draft): add AI-assisted draft for ${{ inputs.topic }}"
+          branch: "draft/${{ github.run_number }}"
+          delete-branch: true
+          title: "Draft Review: ${{ inputs.topic }}"
+          body: |
+            ## Utility Intelligence — AI Draft Ready for Review
+
+            - **Topic:** ${{ inputs.topic }}
+            - **Domain:** ${{ inputs.domain }}
+            - **Type:** `${{ inputs.kind }}`
+
+            ### Human Review Checklist
+            - [ ] Verify regulatory & tariff accuracy
+            - [ ] Confirm no confidential or employer-proprietary data is included
+            - [ ] Review generated distribution drafts in `distribution_drafts/`
+            - [ ] Merge PR to publish automatically via GitHub Pages

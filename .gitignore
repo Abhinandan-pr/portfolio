@@ -1,0 +1,19 @@
+# Jekyll & Bundler
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+
+# Python AI & Automation Scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.env
+
+# Local draft outputs (keep tracked examples if desired, ignore scratch)
+.DS_Store
+Thumbs.db

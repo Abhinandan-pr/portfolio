@@ -1,0 +1,76 @@
+---
+layout: default
+body_class: layout-article
+---
+<div class="reading-progress" aria-hidden="true"><div class="reading-progress-bar" id="reading-progress-bar"></div></div>
+
+<article class="article-shell" itemscope itemtype="https://schema.org/Article">
+  <header class="article-header">
+    <div class="container container-narrow">
+      <div class="article-meta-row">
+        <a href="{{ '/articles/' | relative_url }}" class="breadcrumb-link">Articles</a>
+        <span aria-hidden="true">/</span>
+        {% if page.categories and page.categories.size > 0 %}
+          <span class="meta-category">{{ page.categories | first }}</span>
+        {% endif %}
+        <span class="meta-sep">·</span>
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% assign words = content | number_of_words %}
+        {% assign minutes = words | divided_by: 200 | plus: 1 %}
+        <span class="meta-sep">·</span>
+        <span>{{ minutes }} min read</span>
+      </div>
+
+      <h1 class="article-title" itemprop="headline">{{ page.title }}</h1>
+
+      {% if page.subtitle %}
+        <p class="article-subtitle" itemprop="description">{{ page.subtitle }}</p>
+      {% elsif page.description %}
+        <p class="article-subtitle" itemprop="description">{{ page.description }}</p>
+      {% endif %}
+
+      <div class="article-byline">
+        <div class="byline-author">
+          <span class="author-monogram" aria-hidden="true">A</span>
+          <div>
+            <strong itemprop="author">{{ page.author | default: site.author.name }}</strong>
+            <span>{{ site.author.role }}</span>
+          </div>
+        </div>
+        {% if page.tags and page.tags.size > 0 %}
+          <div class="tag-list">
+            {% for tag in page.tags %}
+              <span class="tag-chip">{{ tag }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  {% if page.cover_image %}
+    <figure class="article-cover">
+      <div class="container">
+        <img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_alt | default: page.title }}" loading="eager">
+        {% if page.cover_caption %}
+          <figcaption>{{ page.cover_caption }}</figcaption>
+        {% endif %}
+      </div>
+    </figure>
+  {% endif %}
+
+  <div class="container container-article">
+    <div class="article-body prose" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card" id="toc-container">
+        <h3>Contents</h3>
+        <nav id="article-toc" aria-label="Table of contents"></nav>
+      </div>
+
+      {% include canonical_notice.html %}
+    </aside>
+  </div>
+</article>

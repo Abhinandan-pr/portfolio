@@ -1,0 +1,33 @@
+main:
+  - title: "Overview"
+    url: "/"
+  - title: "Portfolio"
+    url: "/portfolio/"
+  - title: "Research"
+    url: "/research/"
+  - title: "Case Studies"
+    url: "/case-studies/"
+  - title: "Articles"
+    url: "/articles/"
+  - title: "Ecosystem"
+    url: "/ecosystem/"
+
+footer_portfolio:
+  - title: "Experience & Impact"
+    url: "/portfolio/experience/"
+  - title: "VoltEngine & Projects"
+    url: "/portfolio/projects/"
+  - title: "Skills & Domain"
+    url: "/portfolio/skills/"
+  - title: "Education & CAPM"
+    url: "/portfolio/certifications/"
+
+footer_research:
+  - title: "Smart Metering (AMI)"
+    url: "/research/#smart-metering"
+  - title: "Utility Billing & Tariffs"
+    url: "/research/#billing"
+  - title: "Renewable & Net Metering"
+    url: "/research/#renewable-energy"
+  - title: "Utility Architecture"
+    url: "/research/#utility-architecture"

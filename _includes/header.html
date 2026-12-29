@@ -1,0 +1,51 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-lockup" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+          <rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="1.75"/>
+          <path d="M15.5 6.5L9.5 15H14.5L12.5 21.5L18.5 13H13.5L15.5 6.5Z" fill="var(--accent-amber)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>Abhinandan</strong>
+        <span>Utility Intelligence</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      {% for item in site.data.navigation.main %}
+        {% assign item_url = item.url %}
+        {% assign is_active = false %}
+        {% if item_url == "/" and page.url == "/" %}
+          {% assign is_active = true %}
+        {% elsif item_url != "/" and page.url contains item_url %}
+          {% assign is_active = true %}
+        {% endif %}
+        <a href="{{ item.url | relative_url }}" class="nav-link{% if is_active %} is-active{% endif %}">{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn search-trigger" id="open-search-btn" aria-label="Search site" title="Search (/)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="kbd-hint">/</span>
+      </button>
+      <button type="button" class="icon-btn theme-toggle" id="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle light/dark mode">
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+    <div class="container mobile-nav-inner">
+      {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}" class="mobile-nav-link">{{ item.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</header>

@@ -1,0 +1,66 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="1.75"/>
+            <path d="M15.5 6.5L9.5 15H14.5L12.5 21.5L18.5 13H13.5L15.5 6.5Z" fill="var(--accent-amber)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Abhinandan</strong>
+          <span>Utility Intelligence</span>
+        </span>
+      </div>
+      <p class="footer-summary">
+        GitHub-first portfolio &amp; independent research publication focused on Revenue Management Systems (RMS),
+        Smart Metering (AMI/MDM), and utility billing architecture.
+      </p>
+      <div class="footer-contact-links">
+        <a href="mailto:{{ site.data.profile.email }}">{{ site.data.profile.email }}</a>
+        <span>·</span>
+        <a href="{{ site.data.profile.github_url }}" target="_blank" rel="noopener">GitHub</a>
+        {% if site.data.profile.linkedin_url != "" %}
+          <span>·</span>
+          <a href="{{ site.data.profile.linkedin_url }}" target="_blank" rel="noopener">LinkedIn</a>
+        {% endif %}
+        <span>·</span>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Portfolio</h4>
+      <ul>
+        {% for item in site.data.navigation.footer_portfolio %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Research Domains</h4>
+      <ul>
+        {% for item in site.data.navigation.footer_research %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Publishing System</h4>
+      <ul>
+        <li><a href="{{ '/ecosystem/' | relative_url }}">Architecture &amp; Automation</a></li>
+        <li><a href="{{ '/articles/' | relative_url }}">All Articles</a></li>
+        <li><a href="{{ '/case-studies/' | relative_url }}">Case Studies</a></li>
+        <li><a href="{{ site.data.profile.resume_pdf | relative_url }}" download>Download Resume (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; {{ 'now' | date: "%Y" }} {{ site.data.profile.name }} · {{ site.data.profile.location }}. Canonical source hosted on GitHub Pages.</p>
+    <p class="footer-note">Built with Jekyll &amp; automated PR-gated research workflows.</p>
+  </div>
+</footer>

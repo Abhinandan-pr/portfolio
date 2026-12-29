@@ -1,0 +1,80 @@
+title: "Abhinandan · Utility Intelligence"
+tagline: "Utility Billing Systems, Smart Metering & Independent Energy Research"
+description: >-
+  Personal portfolio and independent research publication by Abhinandan —
+  Business Analyst specializing in Revenue Management Systems (RMS),
+  Smart Metering (AMI/MDM), prepaid/postpaid utility billing, and solar net-metering.
+url: "https://abhinandan-pr.github.io"
+baseurl: "/portfolio"
+lang: "en-IN"
+timezone: "Asia/Kolkata"
+
+author:
+  name: "Abhinandan"
+  role: "Business Analyst · Utility RMS & Smart Metering"
+  email: "abhinandanroy165@gmail.com"
+  location: "Patna, Bihar, India"
+  github: "Abhinandan-pr"
+  linkedin: "" # Add your LinkedIn profile URL (e.g., https://www.linkedin.com/in/your-handle/)
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  toc_levels: 2..3
+
+permalink: /articles/:year/:month/:day/:title/
+
+collections:
+  research:
+    output: true
+    permalink: /research/:path/
+  case_studies:
+    output: true
+    permalink: /case-studies/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Abhinandan"
+      comments: false
+  - scope:
+      path: ""
+      type: "research"
+    values:
+      layout: "research"
+      author: "Abhinandan"
+  - scope:
+      path: ""
+      type: "case_studies"
+    values:
+      layout: "case_study"
+      author: "Abhinandan"
+  - scope:
+      path: ""
+    values:
+      layout: "page"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts/
+  - distribution_drafts/
+  - drafts/
+  - vendor/
+  - .venv/
+  - __pycache__/
+  - "*.py"
+  - "*.pyc"
+
+sass:
+  style: compressed

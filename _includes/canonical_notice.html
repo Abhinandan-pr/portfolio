@@ -1,0 +1,21 @@
+<div class="sidebar-card canonical-card">
+  <h3>Canonical Source &amp; Distribution</h3>
+  <p class="canonical-desc">
+    This is the canonical primary publication on <strong>Utility Intelligence</strong>.
+    Syndicated editions on Medium, Hashnode, DEV, and LinkedIn carry canonical attribution back to this URL.
+  </p>
+  <div class="canonical-url-box">
+    <code id="canonical-url-text">{{ page.url | absolute_url }}</code>
+    <button type="button" class="copy-small-btn" data-copy-target="canonical-url-text">Copy</button>
+  </div>
+  {% if page.distribution %}
+    <ul class="dist-status-list">
+      {% for ch in page.distribution %}
+        <li>
+          <span>{{ ch[0] | capitalize }}</span>
+          <span class="dist-state">{{ ch[1] }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</div>

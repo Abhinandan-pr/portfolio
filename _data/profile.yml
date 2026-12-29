@@ -1,0 +1,131 @@
+name: "Abhinandan"
+title: "Business Analyst · Utility RMS & Smart Metering"
+publication_brand: "Utility Intelligence"
+location: "Patna, Bihar, India"
+email: "abhinandanroy165@gmail.com"
+phone: "+91-7979960227"
+github_url: "https://github.com/Abhinandan-pr"
+linkedin_url: "" # Add your LinkedIn URL here when ready
+resume_pdf: "/assets/docs/Abhinandan_Business_Analyst_Resume.pdf"
+
+summary: >-
+  Business Analyst with a strong foundation in utility billing systems, stakeholder management,
+  and end-to-end product delivery, specializing in translating complex regulatory and operational
+  requirements into scalable solutions across Revenue Management Systems (RMS) and Smart Metering.
+  Experienced in authoring BRD/FRDs, leading User Acceptance Testing (UAT), managing issue resolution,
+  and supporting 1.35M+ electricity consumers at go-live.
+
+highlights:
+  - value: "1.35M+"
+    label: "Electricity Consumers Supported"
+    detail: "Pilot Go-Live of government utility RMS platform"
+  - value: "RMS & AMI"
+    label: "Core Utility Domain"
+    detail: "Prepaid/postpaid billing, tariff slabs & smart metering"
+  - value: "BRD → UAT"
+    label: "End-to-End Ownership"
+    detail: "Regulatory translation to production release validation"
+  - value: "VoltEngine"
+    label: "Lead Developer"
+    detail: "Automated tariff validation & utility billing engine"
+
+competencies:
+  - group: "Business Analysis & Domain"
+    items:
+      - "Requirement Gathering (BRD/FRD)"
+      - "User Acceptance Testing (UAT)"
+      - "Revenue Management Systems (RMS)"
+      - "Prepaid & Postpaid Billing"
+      - "Smart Metering (AMI / MDM)"
+      - "Government Utility Operations"
+  - group: "Project Delivery"
+    items:
+      - "Agile & Waterfall Methodologies"
+      - "Software Development Life Cycle (SDLC)"
+      - "Stakeholder Liaison"
+      - "Go-Live Support"
+      - "Risk & Issue Tracking"
+      - "Sprint Analysis"
+  - group: "Tools & Analytics"
+    items:
+      - "Jira & Sprint Dashboards"
+      - "SQL & Data Analytics"
+      - "Process Flow Mapping"
+      - "Field-Data Usability Optimization"
+      - "Excel & Executive Dashboards"
+
+experience:
+  - company: "Fluentgrid Limited"
+    location: "Patna, Bihar, India"
+    role: "Junior Business Analyst"
+    employment_type: "Full-Time"
+    period: "March 2025 – Present"
+    impact_tag: "1.35M+ Consumers Go-Live"
+    bullets:
+      - "Own and manage a complete module in the RMS (Revenue Management System) product tailored for large-scale government utility operations."
+      - "Act as primary liaison between development teams and complex stakeholders—including government officials and field consumers—to gather, analyze, and document detailed business requirements."
+      - "Lead end-to-end User Acceptance Testing (UAT) cycles, validating functional accuracy, tariff rules, and performance criteria prior to release."
+      - "Played a critical role in the Pilot Go-Live of the RMS platform supporting 1.35M+ electricity consumers by onboarding users, resolving adoption blockers, and ensuring a smooth transition."
+      - "Collaborate cross-functionally with product, QA, and implementation teams while leveraging field data to continuously improve system usability and consumer experience."
+  - company: "Mitt Arv"
+    location: "Hyderabad, Telangana, India"
+    role: "Project Analyst"
+    employment_type: "Full-Time"
+    period: "March 2024 – February 2025"
+    impact_tag: "Agile Delivery & Analytics"
+    bullets:
+      - "Collaborated full-time with cross-functional teams to analyze project and operational data, translating findings into actionable insights for leadership decision-making."
+      - "Designed and maintained Jira dashboards and analytical reports to monitor milestone progress, surface delivery risks early, and drive timely issue resolution."
+      - "Conducted comprehensive Sprint analysis, providing data-backed recommendations for resource allocation, backlog prioritization, and timeline optimization."
+
+projects:
+  - name: "VoltEngine Library"
+    role: "Lead Developer & Architect"
+    status: "Production Library"
+    summary: >-
+      Architected and deployed an automated utility billing engine handling complex prepaid and
+      postpaid scenarios, multi-tier tariff slabs, and regulatory billing validations to
+      significantly reduce manual processing overhead.
+    capabilities:
+      - "Prepaid daily deduction & negative-balance grace logic"
+      - "Postpaid slab-wise tariff & fixed-charge calculation"
+      - "Automated bill determinant validation & audit trails"
+    stack:
+      - "Python"
+      - "SQL"
+      - "Tariff Rule Engine"
+      - "Billing QA Automation"
+  - name: "Utility Intelligence Publishing Ecosystem"
+    role: "Founder & Systems Architect"
+    status: "Active Platform"
+    summary: >-
+      GitHub-first research and publishing infrastructure powering canonical Markdown publications,
+      automated PR-gated AI drafting, SVG architecture diagrams, and multi-platform distribution
+      drafts for Medium, LinkedIn, Hashnode, and DEV.
+    capabilities:
+      - "Canonical Markdown source of truth on GitHub Pages"
+      - "AI research & article drafting via PR review gate"
+      - "Cross-platform canonical-attributed distribution generator"
+    stack:
+      - "Jekyll"
+      - "GitHub Actions"
+      - "Python"
+      - "SEO & Sitemap"
+
+education_certifications:
+  - title: "Certified Associate in Project Management (CAPM)"
+    issuer: "Project Management Institute (PMI)"
+    period: "In Progress (Target: 2026)"
+    type: "Certification"
+  - title: "Master of Business Administration (MBA) — Finance"
+    issuer: "College of Commerce"
+    period: "August 2023 – September 2025"
+    type: "Degree"
+  - title: "Bachelor of Science (BS) — Chemistry"
+    issuer: "Patna Science College"
+    period: "July 2019 – June 2022"
+    type: "Degree"
+  - title: "Google Data Analytics Professional Certificate"
+    issuer: "Google / Coursera"
+    period: "Completed"
+    type: "Certification"
