@@ -1,0 +1,52 @@
+---
+layout: default
+body_class: layout-case-study
+---
+<div class="reading-progress" aria-hidden="true"><div class="reading-progress-bar" id="reading-progress-bar"></div></div>
+
+<article class="article-shell">
+  <header class="article-header">
+    <div class="container container-narrow">
+      <div class="article-meta-row">
+        <a href="{{ '/case-studies/' | relative_url }}" class="breadcrumb-link">Case Studies</a>
+        {% if page.sector %}
+          <span aria-hidden="true">/</span>
+          <span class="meta-category">{{ page.sector }}</span>
+        {% endif %}
+        {% if page.scale %}
+          <span class="meta-sep">·</span>
+          <span>{{ page.scale }}</span>
+        {% endif %}
+      </div>
+
+      <h1 class="article-title">{{ page.title }}</h1>
+      {% if page.summary %}
+        <p class="article-subtitle">{{ page.summary }}</p>
+      {% endif %}
+
+      {% if page.metrics %}
+        <div class="case-metrics-strip">
+          {% for metric in page.metrics %}
+            <div class="case-metric">
+              <span class="case-metric-val">{{ metric.value }}</span>
+              <span class="case-metric-lbl">{{ metric.label }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="container container-article">
+    <div class="article-body prose">
+      {{ content }}
+    </div>
+    <aside class="article-sidebar">
+      <div class="sidebar-card" id="toc-container">
+        <h3>Case Study Breakdown</h3>
+        <nav id="article-toc" aria-label="Case study sections"></nav>
+      </div>
+      {% include canonical_notice.html %}
+    </aside>
+  </div>
+</article>

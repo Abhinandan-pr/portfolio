@@ -1,0 +1,63 @@
+---
+layout: default
+body_class: layout-research
+---
+<div class="reading-progress" aria-hidden="true"><div class="reading-progress-bar" id="reading-progress-bar"></div></div>
+
+<article class="article-shell">
+  <header class="article-header research-header">
+    <div class="container container-narrow">
+      <div class="article-meta-row">
+        <a href="{{ '/research/' | relative_url }}" class="breadcrumb-link">Utility Intelligence Research</a>
+        {% if page.domain %}
+          <span aria-hidden="true">/</span>
+          <span class="meta-category">{{ page.domain }}</span>
+        {% endif %}
+        {% if page.paper_id %}
+          <span class="meta-sep">·</span>
+          <code class="paper-id">{{ page.paper_id }}</code>
+        {% endif %}
+        {% if page.status %}
+          <span class="meta-sep">·</span>
+          <span class="status-text">{{ page.status }}</span>
+        {% endif %}
+      </div>
+
+      <h1 class="article-title">{{ page.title }}</h1>
+
+      {% if page.abstract %}
+        <div class="abstract-box">
+          <span class="abstract-label">Executive Abstract</span>
+          <p>{{ page.abstract }}</p>
+        </div>
+      {% endif %}
+
+      <div class="article-byline">
+        <div class="byline-author">
+          <span class="author-monogram" aria-hidden="true">A</span>
+          <div>
+            <strong>{{ page.author | default: site.author.name }}</strong>
+            <span>{% if page.date %}{{ page.date | date: "%B %Y" }} · {% endif %}{{ site.author.role }}</span>
+          </div>
+        </div>
+        {% if page.pdf_url %}
+          <a href="{{ page.pdf_url | relative_url }}" class="btn btn-secondary btn-sm" download>Download Paper (PDF)</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <div class="container container-article">
+    <div class="article-body prose">
+      {{ content }}
+    </div>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card" id="toc-container">
+        <h3>Paper Sections</h3>
+        <nav id="article-toc" aria-label="Paper table of contents"></nav>
+      </div>
+      {% include canonical_notice.html %}
+    </aside>
+  </div>
+</article>
