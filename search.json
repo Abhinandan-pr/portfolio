@@ -2,26 +2,6 @@
 layout: null
 ---
 [
-  {% for post in site.posts %}
-  {
-    "title": {{ post.title | jsonify }},
-    "url": {{ post.url | relative_url | jsonify }},
-    "type": "Article",
-    "domain": {{ post.categories | join: ", " | jsonify }},
-    "description": {{ post.subtitle | default: post.description | default: "" | jsonify }},
-    "content": {{ post.content | strip_html | truncatewords: 120 | jsonify }}
-  },
-  {% endfor %}
-  {% for item in site.research %}
-  {
-    "title": {{ item.title | jsonify }},
-    "url": {{ item.url | relative_url | jsonify }},
-    "type": "Research Paper",
-    "domain": {{ item.domain | default: "Research" | jsonify }},
-    "description": {{ item.abstract | default: "" | truncate: 160 | jsonify }},
-    "content": {{ item.content | strip_html | truncatewords: 120 | jsonify }}
-  },
-  {% endfor %}
   {% for item in site.case_studies %}
   {
     "title": {{ item.title | jsonify }},
@@ -46,6 +26,14 @@ layout: null
     "type": "Portfolio",
     "domain": "Billing Engine",
     "description": "Automated utility billing engine handling prepaid, postpaid, and tariff slab validations.",
-    "content": "VoltEngine Library Lead Developer prepaid postpaid billing tariff validation Utility Intelligence"
+    "content": "VoltEngine Library Lead Developer prepaid postpaid billing tariff validation"
+  },
+  {
+    "title": "Skills & Education — Abhinandan",
+    "url": {{ "/portfolio/skills/" | relative_url | jsonify }},
+    "type": "Portfolio",
+    "domain": "Capabilities & Credentials",
+    "description": "BRD/FRD, UAT, RMS, Smart Metering, SQL, Jira, MBA Finance, PMI CAPM.",
+    "content": "Requirement Gathering UAT Revenue Management Systems Smart Metering Agile Waterfall SDLC Jira SQL Excel CAPM MBA"
   }
 ]

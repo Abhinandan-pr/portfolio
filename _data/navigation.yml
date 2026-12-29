@@ -5,12 +5,10 @@ main:
     url: "/portfolio/"
   - title: "Experience"
     url: "/portfolio/experience/"
+  - title: "Projects"
+    url: "/portfolio/projects/"
   - title: "Case Studies"
     url: "/case-studies/"
-  - title: "Research"
-    url: "/research/"
-  - title: "Articles"
-    url: "/articles/"
 
 footer_portfolio:
   - title: "Full Resume & Overview"
@@ -22,12 +20,10 @@ footer_portfolio:
   - title: "Skills & Certifications"
     url: "/portfolio/skills/"
 
-footer_research:
-  - title: "Smart Metering (AMI)"
-    url: "/research/"
-  - title: "Utility Billing & Tariffs"
-    url: "/research/"
-  - title: "Renewable & Net Metering"
-    url: "/research/"
-  - title: "Utility Architecture"
-    url: "/research/"
+footer_case_studies:
+  - title: "All Case Studies"
+    url: "/case-studies/"
+  - title: "Daily ToD vs. Daily Flat Rate"
+    url: "/case-studies/daily-tod-vs-flat-rate-smart-billing/"
+  - title: "Pre-Billing VEE Gatekeeper & ML"
+    url: "/case-studies/pre-billing-vee-gatekeeper/"

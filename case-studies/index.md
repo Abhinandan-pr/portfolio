@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Utility Systems Case Studies"
-eyebrow: "Applied Field Analysis"
-description: "Operational case studies examining RMS go-live readiness, prepaid ledger edge cases, and solar net-metering billing reconciliation."
+title: "Case Studies"
+eyebrow: "Authored Work"
+description: "Applied utility billing and smart metering architecture case studies, including mathematical tariff settlement analysis and an interactive Pre-Billing VEE + ML Anomaly Gatekeeper demo."
 permalink: /case-studies/
 ---
 
