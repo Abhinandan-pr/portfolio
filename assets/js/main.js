@@ -159,4 +159,64 @@
       });
     });
   }
+
+  // 8. Auto-Update Experience Duration & Days Since Career Start
+  function parseYmd(str) {
+    var parts = (str || '').split('-');
+    if (parts.length !== 3) return null;
+    return {
+      y: parseInt(parts[0], 10),
+      m: parseInt(parts[1], 10),
+      d: parseInt(parts[2], 10)
+    };
+  }
+
+  function calcExperience(startStr, endStr) {
+    var s = parseYmd(startStr);
+    if (!s) return null;
+    var now = new Date();
+    var e = endStr ? parseYmd(endStr) : {
+      y: now.getFullYear(),
+      m: now.getMonth() + 1,
+      d: now.getDate()
+    };
+    if (!e) return null;
+
+    var startUtc = Date.UTC(s.y, s.m - 1, s.d);
+    var endUtc = Date.UTC(e.y, e.m - 1, e.d);
+    var days = Math.max(0, Math.floor((endUtc - startUtc) / 86400000));
+
+    var totalMonths = (e.y - s.y) * 12 + (e.m - s.m);
+    if (e.d < s.d) totalMonths -= 1;
+    totalMonths = Math.max(0, totalMonths);
+
+    var yrs = Math.floor(totalMonths / 12);
+    var mos = totalMonths % 12;
+    var parts = [];
+    if (yrs > 0) parts.push(yrs + (yrs === 1 ? ' yr' : ' yrs'));
+    if (mos > 0 || yrs === 0) parts.push(mos + (mos === 1 ? ' mo' : ' mos'));
+
+    return {
+      duration: parts.join(' '),
+      days: days,
+      daysText: days.toLocaleString('en-IN') + (days === 1 ? ' day' : ' days')
+    };
+  }
+
+  document.querySelectorAll('[data-career-start]').forEach(function (container) {
+    var startStr = container.getAttribute('data-career-start');
+    var endStr = container.getAttribute('data-career-end') || '';
+    var stats = calcExperience(startStr, endStr);
+    if (!stats) return;
+
+    container.querySelectorAll('[data-exp-duration]').forEach(function (el) {
+      el.textContent = stats.duration;
+    });
+    container.querySelectorAll('[data-exp-days]').forEach(function (el) {
+      el.textContent = stats.daysText;
+    });
+    container.querySelectorAll('[data-exp-full]').forEach(function (el) {
+      el.textContent = stats.duration + ' (' + stats.daysText + ')';
+    });
+  });
 })();

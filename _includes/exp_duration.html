@@ -1,0 +1,34 @@
+{% assign start_parts = site.data.profile.career_start_date | split: "-" %}
+{% assign sy = start_parts[0] | plus: 0 %}
+{% assign sm = start_parts[1] | plus: 0 %}
+{% assign sd = start_parts[2] | plus: 0 %}
+{% assign ny = "now" | date: "%Y" | plus: 0 %}
+{% assign nm = "now" | date: "%-m" | plus: 0 %}
+{% assign nd = "now" | date: "%-d" | plus: 0 %}
+{% assign total_months = ny | minus: sy | times: 12 | plus: nm | minus: sm %}
+{% if nd < sd %}
+  {% assign total_months = total_months | minus: 1 %}
+{% endif %}
+{% if total_months < 0 %}
+  {% assign total_months = 0 %}
+{% endif %}
+{% assign exp_yrs = total_months | divided_by: 12 %}
+{% assign exp_mos = total_months | modulo: 12 %}
+{% capture exp_duration_text %}{% if exp_yrs > 0 %}{{ exp_yrs }} {% if exp_yrs == 1 %}yr{% else %}yrs{% endif %}{% endif %}{% if exp_mos > 0 or exp_yrs == 0 %}{% if exp_yrs > 0 %} {% endif %}{{ exp_mos }} {% if exp_mos == 1 %}mo{% else %}mos{% endif %}{% endif %}{% endcapture %}
+{% assign start_ts = site.data.profile.career_start_date | date: "%s" | plus: 0 %}
+{% assign now_ts = "now" | date: "%s" | plus: 0 %}
+{% assign exp_days = now_ts | minus: start_ts | divided_by: 86400 %}
+{% if exp_days < 0 %}
+  {% assign exp_days = 0 %}
+{% endif %}
+{% if include.mode == "metric" %}
+<div class="metric-item" data-career-start="{{ site.data.profile.career_start_date }}">
+  <span class="metric-val" data-exp-duration>{{ exp_duration_text | strip }}</span>
+  <span class="metric-lbl">{{ include.label | default: "Full-Time Experience" }}</span>
+  <span class="metric-detail">Since {{ site.data.profile.career_start_label }} · <span data-exp-days>{{ exp_days }} days</span></span>
+</div>
+{% elsif include.mode == "full" %}
+<span data-career-start="{{ site.data.profile.career_start_date }}"><span data-exp-full>{{ exp_duration_text | strip }} ({{ exp_days }} days)</span></span>
+{% else %}
+<span data-career-start="{{ site.data.profile.career_start_date }}"><span data-exp-duration>{{ exp_duration_text | strip }}</span></span>
+{% endif %}

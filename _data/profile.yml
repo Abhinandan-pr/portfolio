@@ -7,25 +7,31 @@ github_url: "https://github.com/Abhinandan-pr"
 linkedin_url: "" # Add your LinkedIn profile URL (e.g. https://www.linkedin.com/in/your-handle/)
 resume_pdf: "/assets/docs/Abhinandan_Business_Analyst_Resume.pdf"
 
+# Auto-calculation anchor: templates (Liquid at build) and assets/js/main.js (live in browser)
+# calculate total years, months, and days of full-time experience from this date without manual updates.
+career_start_date: "2024-03-01"
+career_start_label: "Mar 2024"
+
 summary: >-
-  Business Analyst with ~2 years of experience across utility billing systems, stakeholder
-  coordination, and project analytics. Currently working on Revenue Management Systems (RMS)
-  and Smart Metering at Fluentgrid Limited—writing BRDs and FRDs, running UAT cycles, and
-  supporting a pilot rollout covering 1.35M+ electricity consumers.
+  Business Analyst working across utility billing systems, stakeholder coordination, and project
+  analytics since March 2024. At Fluentgrid Limited, I manage an RMS module for Bihar's statewide
+  utility operations (~2 Cr consumer base, ~10L consumers in my direct scope), focusing on prepaid
+  daily deduction, tariff slabs, month-end reconciliation, and UAT delivery.
 
 highlights:
-  - value: "~2 Years"
-    label: "BA & Analytics Experience"
-    detail: "Fluentgrid Limited & Mitt Arv"
-  - value: "1.35M+"
-    label: "Consumers at Pilot Go-Live"
-    detail: "Government utility RMS rollout"
-  - value: "RMS & AMI"
-    label: "Domain Focus"
-    detail: "Prepaid/postpaid billing & tariff rules"
+  - value: "Auto"
+    label: "Full-Time Experience"
+    detail: "Since Mar 2024"
+    is_dynamic_experience: true
+  - value: "~2 Cr"
+    label: "Bihar Go-Live Base"
+    detail: "~10L consumers handled directly (1.35M+ at Pilot)"
+  - value: "Prepaid RMS"
+    label: "Billing & Tariff Focus"
+    detail: "Daily deduction, tariff slabs & month-end reconciliation"
   - value: "BRD to UAT"
     label: "BA Lifecycle Work"
-    detail: "Requirements, testing & release support"
+    detail: "Requirements, testing & go-live support"
 
 competencies:
   - group: "Business Analysis & Domain"
@@ -33,9 +39,9 @@ competencies:
       - "BRD & FRD Documentation"
       - "User Acceptance Testing (UAT)"
       - "Revenue Management Systems (RMS)"
-      - "Prepaid & Postpaid Billing"
-      - "Smart Metering (AMI / MDM)"
-      - "Tariff & Slab Validation"
+      - "Prepaid Daily Deduction & Reconciliation"
+      - "Tariff Slabs & Smart Metering (AMI / MDM)"
+      - "State Utility Operations"
   - group: "Delivery & Stakeholders"
     items:
       - "Agile & Waterfall SDLC"
@@ -57,18 +63,22 @@ experience:
     role: "Junior Business Analyst"
     employment_type: "Full-Time"
     period: "March 2025 – Present"
-    impact_tag: "1.35M+ Consumers Go-Live"
+    start_date: "2025-03-01"
+    end_date: ""
+    impact_tag: "Bihar Go-Live (~2 Cr Base · ~10L Handled)"
     bullets:
-      - "Manage a core module in the Revenue Management System (RMS) product used for state government electricity utility operations."
+      - "Manage a core module in the Revenue Management System (RMS) supporting statewide Bihar utility operations (~2 Cr total consumer base, with ~10 lakh consumers handled directly under my scope)."
+      - "Work on prepaid billing rules—covering daily consumption deduction, multi-slab tariff calculations, prepaid rebates, and month-end true-up reconciliation."
       - "Work with developers, QA, utility officials, and field staff to gather requirements and document BRDs and FRDs."
       - "Plan and run User Acceptance Testing (UAT) before releases to verify tariff rules, billing calculations, and edge cases."
-      - "Supported the Pilot Go-Live of the RMS platform for 1.35M+ electricity consumers—helping onboard users, log field issues, and clear adoption blockers."
-      - "Review field feedback and support ticket trends with product and QA teams to fix usability issues in daily billing workflows."
+      - "Supported the initial Pilot Go-Live (1.35M+ consumers) through full Bihar Go-Live—helping onboard users, log field issues, and clear adoption blockers."
   - company: "Mitt Arv"
     location: "Hyderabad, Telangana, India"
     role: "Project Analyst"
     employment_type: "Full-Time"
     period: "March 2024 – February 2025"
+    start_date: "2024-03-01"
+    end_date: "2025-03-01"
     impact_tag: "Agile Reporting & Jira"
     bullets:
       - "Worked with product and engineering teams to review project and operations data and prepare regular status updates."
@@ -81,29 +91,30 @@ projects:
     status: "Python / SQL Tool"
     summary: >-
       Built a Python and SQL billing engine to model prepaid daily deductions, postpaid slab
-      tariffs, and bill validation checks, cutting down manual spreadsheet checking during testing.
+      tariffs, and month-end reconciliation checks, cutting down manual spreadsheet checking during testing.
     capabilities:
       - "Prepaid daily deduction and negative-balance grace checks"
-      - "Postpaid slab-wise tariff and fixed-charge calculation"
+      - "Postpaid slab-wise tariff, fixed-charge, and ToD true-up calculation"
       - "Automated bill determinant checks and audit logs"
     stack:
       - "Python"
       - "SQL"
       - "Tariff Rule Checks"
       - "Billing QA"
-  - name: "Government Utility RMS Module & Pilot Rollout"
+  - name: "Bihar Utility RMS Module & Rollout"
     role: "Junior Business Analyst"
-    status: "Live (1.35M+ Consumers)"
+    status: "Live (~2 Cr Bihar · ~10L Scope)"
     summary: >-
-      Handled requirements documentation, UAT sign-off, and rollout support for a core RMS
-      module across more than 1.35M electricity connections.
+      Handled requirements documentation, prepaid billing validation, UAT sign-off, and rollout
+      support from the 1.35M+ Pilot Go-Live to statewide Bihar Go-Live (~2 Cr platform base,
+      ~10 lakh consumers handled directly).
     capabilities:
-      - "Translated regulatory tariff and billing workflows into BRD/FRD specs"
+      - "Translated prepaid daily deduction, tariff slab, and reconciliation rules into BRD/FRD specs"
       - "Ran UAT cycles with QA, product, and field operations teams"
       - "Triaged go-live issues and tracked usability fixes from field feedback"
     stack:
       - "RMS"
-      - "Smart Metering"
+      - "Prepaid Billing"
       - "UAT"
       - "SQL & Jira"
 

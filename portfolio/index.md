@@ -2,7 +2,7 @@
 layout: page
 title: "Resume & Portfolio"
 eyebrow: "Abhinandan · Business Analyst"
-description: "Business Analyst with ~2 years of experience in Revenue Management Systems (RMS), smart metering (AMI/MDM), prepaid/postpaid billing, and project analytics."
+description: "Business Analyst working on Revenue Management Systems (RMS), prepaid daily billing, smart metering (AMI/MDM), and project analytics since March 2024."
 permalink: /portfolio/
 ---
 
@@ -23,7 +23,8 @@ permalink: /portfolio/
       <div>{{ site.data.profile.email }} · {{ site.data.profile.phone }}</div>
     </div>
   </div>
-  <p style="margin:0; color: var(--ink-secondary);">{{ site.data.profile.summary }}</p>
+  <p style="margin:0 0 10px; color: var(--ink-secondary);">{{ site.data.profile.summary }}</p>
+  <p style="margin:0; font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-teal);">Total Full-Time Experience (since {{ site.data.profile.career_start_label }}): {% include exp_duration.html mode="full" %}</p>
 </div>
 
 <h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Skills &amp; Domain Areas</h2>

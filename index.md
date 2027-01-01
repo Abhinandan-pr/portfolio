@@ -1,19 +1,20 @@
 ---
 layout: default
-title: "Business Analyst · Utility RMS & Smart Metering"
-description: "Portfolio, work experience, and case studies by Abhinandan — Business Analyst with ~2 years of experience in Revenue Management Systems (RMS), smart metering, and project analytics."
+title: "Business Analyst · Utility Billing & Smart Metering"
+description: "Portfolio, work experience, and case studies by Abhinandan — Business Analyst working on Revenue Management Systems (RMS), prepaid daily billing, smart metering, and project analytics."
 ---
 
 <section class="hero-section">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="section-eyebrow">Business Analyst · Utility RMS &amp; Smart Metering</p>
-      <h1 class="hero-title">Working on utility billing rules, smart metering data, and RMS delivery.</h1>
+      <p class="section-eyebrow">Abhinandan · Utility RMS &amp; Prepaid Billing</p>
+      <h1 class="hero-title">Business Analyst for Utility Billing &amp; Smart Metering</h1>
       <p class="hero-lead">
-        I'm a Business Analyst with around two years of experience across project analytics
-        and government utility operations. At <strong>Fluentgrid Limited</strong>, I manage
-        an RMS billing module, write BRD/FRD specs, run UAT cycles, and supported the pilot
-        go-live for <strong>1.35M+ electricity consumers</strong>.
+        Working across utility billing systems and project analytics since March 2024
+        ({% include exp_duration.html mode="full" %}). At <strong>Fluentgrid Limited</strong>,
+        I manage an RMS module for Bihar's statewide go-live (<strong>~2 Cr consumer base</strong>,
+        with <strong>~10 lakh consumers</strong> under my scope)—covering prepaid daily deduction,
+        tariff slabs, month-end reconciliation, and UAT delivery.
       </p>
       <div class="hero-cta-row">
         <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">View Resume &amp; Portfolio</a>
@@ -33,7 +34,7 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
       <aside class="hero-dossier-card" aria-label="Quick profile summary">
         <div class="dossier-head">
           <span class="dossier-kicker">Quick Summary</span>
-          <span class="dossier-status">~2 Years Experience</span>
+          <span class="dossier-status">{% include exp_duration.html mode="duration" %} Experience</span>
         </div>
 
         <dl class="dossier-list">
@@ -46,12 +47,12 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
             <dd>Project Analyst · Mitt Arv (2024 – 2025)</dd>
           </div>
           <div class="dossier-row">
-            <dt>Domain</dt>
-            <dd>Utility RMS, Prepaid/Postpaid Billing &amp; AMI</dd>
+            <dt>Prepaid &amp; RMS Focus</dt>
+            <dd>Daily Deduction, Tariff Slabs &amp; Month-End Reconciliation</dd>
           </div>
           <div class="dossier-row">
             <dt>Go-Live Scale</dt>
-            <dd>1.35M+ Electricity Consumers at Pilot Rollout</dd>
+            <dd>~2 Cr Bihar Base · ~10L Consumers Handled (1.35M+ Pilot)</dd>
           </div>
           <div class="dossier-row">
             <dt>Billing Project</dt>
@@ -75,11 +76,15 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
 <section class="metrics-band" aria-label="Experience overview">
   <div class="container metrics-grid">
     {% for item in site.data.profile.highlights %}
-      <div class="metric-item">
-        <span class="metric-val">{{ item.value }}</span>
-        <span class="metric-lbl">{{ item.label }}</span>
-        <span class="metric-detail">{{ item.detail }}</span>
-      </div>
+      {% if item.is_dynamic_experience %}
+        {% include exp_duration.html mode="metric" label=item.label %}
+      {% else %}
+        <div class="metric-item">
+          <span class="metric-val">{{ item.value }}</span>
+          <span class="metric-lbl">{{ item.label }}</span>
+          <span class="metric-detail">{{ item.detail }}</span>
+        </div>
+      {% endif %}
     {% endfor %}
   </div>
 </section>
@@ -90,7 +95,7 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
       <div>
         <p class="section-eyebrow">Case Studies</p>
         <h2 class="section-title">Billing &amp; Smart Metering Notes</h2>
-        <p class="section-sub">Practical write-ups from my work with prepaid tariffs and meter read validation—including a ToD rate comparison and a VEE validation BRD/PRD with an interactive demo.</p>
+        <p class="section-sub">Practical write-ups from my work with prepaid daily deduction, ToD reconciliation, and meter read validation—including a ToD rate comparison and a VEE validation BRD/PRD with an interactive demo.</p>
       </div>
       <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
     </div>
@@ -109,7 +114,7 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
       <div>
         <p class="section-eyebrow">Work History</p>
         <h2 class="section-title">Experience</h2>
-        <p class="section-sub">Two years across project analytics at Mitt Arv and utility RMS delivery at Fluentgrid Limited.</p>
+        <p class="section-sub">Full-time experience since March 2024 ({% include exp_duration.html mode="full" %}) across project analytics at Mitt Arv and utility RMS delivery at Fluentgrid Limited.</p>
       </div>
       <a href="{{ '/portfolio/experience/' | relative_url }}" class="section-link">Full experience →</a>
     </div>

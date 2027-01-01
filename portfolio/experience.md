@@ -2,9 +2,13 @@
 layout: page
 title: "Work Experience"
 eyebrow: "Portfolio · Experience"
-description: "RMS module work, requirements gathering, UAT testing, and project analytics across Fluentgrid Limited and Mitt Arv."
+description: "RMS module work, prepaid billing rules, requirements gathering, UAT testing, and project analytics across Fluentgrid Limited and Mitt Arv."
 permalink: /portfolio/experience/
 ---
+
+<p style="margin: 0 0 20px; font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-teal);">
+  Full-Time Experience (since {{ site.data.profile.career_start_label }}): {% include exp_duration.html mode="full" %}
+</p>
 
 <div class="exp-stack">
   {% for job in site.data.profile.experience %}
@@ -16,6 +20,9 @@ permalink: /portfolio/experience/
         </div>
         <div class="exp-period">
           <div>{{ job.period }}</div>
+          {% if job.start_date %}
+            <div data-career-start="{{ job.start_date }}" data-career-end="{{ job.end_date }}"><span data-exp-full></span></div>
+          {% endif %}
           <div>{{ job.impact_tag }}</div>
         </div>
       </div>

@@ -17,8 +17,8 @@ layout: null
     "url": {{ "/portfolio/experience/" | relative_url | jsonify }},
     "type": "Portfolio",
     "domain": "Fluentgrid · Mitt Arv",
-    "description": "Junior Business Analyst working on RMS modules and 1.35M+ consumer Pilot Go-Live.",
-    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Reporting"
+    "description": "Junior Business Analyst managing an RMS module for Bihar Go-Live (~2 Cr base, ~10L consumers handled) and prepaid billing.",
+    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System prepaid daily deduction tariff slabs reconciliation UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Reporting"
   },
   {
     "title": "VoltEngine Library & Utility Projects",
