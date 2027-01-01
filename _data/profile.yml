@@ -14,10 +14,10 @@ career_start_label: "Mar 2024"
 
 summary: >-
   Business Analyst working across utility billing systems, stakeholder coordination, and project
-  analytics since March 2024. At Fluentgrid Limited, I support Bihar's statewide utility Go-Live
-  (~2 Cr consumer base) and directly handle RC/DC (reconnection/disconnection) and daily prepaid
-  RC workflows for 10+ lakh consumers—along with prepaid daily deduction, tariff slabs, month-end
-  reconciliation, and UAT delivery.
+  analytics since March 2024. At Fluentgrid Limited, my scope spans Bihar's ~2 Cr consumer base
+  across postpaid, prepaid, and SD workflows. I have full supervision of RC/DC
+  (reconnection/disconnection) operations (~13–14 lakh scope) and contribute to daily prepaid
+  billing (~13–20 lakh daily billed consumers), BRD/FRD specs, and UAT delivery.
 
 highlights:
   - value: "Auto"
@@ -25,14 +25,14 @@ highlights:
     detail: "Since Mar 2024"
     is_dynamic_experience: true
   - value: "~2 Cr"
-    label: "Bihar Go-Live Base"
-    detail: "10+ lakh consumers in my RC/DC & daily prepaid RC scope"
-  - value: "RC/DC & Prepaid"
-    label: "Billing & Metering Focus"
-    detail: "Daily prepaid RC, daily deduction, tariff slabs & reconciliation"
-  - value: "BRD to UAT"
-    label: "BA Lifecycle Work"
-    detail: "Requirements, testing & go-live support"
+    label: "Bihar Consumer Base"
+    detail: "Postpaid, prepaid & SD workflows (1.35M+ at Pilot)"
+  - value: "RC/DC Lead"
+    label: "Full Supervision"
+    detail: "10+ lakh (~13–14L) reconnection/disconnection scope"
+  - value: "Daily Billing"
+    label: "Prepaid Support"
+    detail: "Contributing on ~13–20L daily prepaid billing & UAT"
 
 competencies:
   - group: "Business Analysis & Domain"
@@ -40,9 +40,9 @@ competencies:
       - "BRD & FRD Documentation"
       - "User Acceptance Testing (UAT)"
       - "Revenue Management Systems (RMS)"
-      - "RC/DC & Daily Prepaid RC"
-      - "Prepaid Daily Deduction & Reconciliation"
-      - "Tariff Slabs & Smart Metering (AMI / MDM)"
+      - "RC/DC (Reconnection / Disconnection)"
+      - "Prepaid, Postpaid & SD Billing"
+      - "Smart Metering (AMI / MDM)"
   - group: "Delivery & Stakeholders"
     items:
       - "Agile & Waterfall SDLC"
@@ -66,13 +66,13 @@ experience:
     period: "March 2025 – Present"
     start_date: "2025-03-01"
     end_date: ""
-    impact_tag: "Bihar Go-Live (~2 Cr Base · 10+ Lakh RC/DC Scope)"
+    impact_tag: "Bihar Go-Live (~2 Cr Base · RC/DC & Prepaid)"
     bullets:
-      - "Manage a core RMS module supporting Bihar's statewide utility Go-Live (~2 Cr total consumer base), directly handling RC/DC (reconnection/disconnection) and daily prepaid RC for 10+ lakh consumers."
-      - "Work on prepaid billing rules—covering daily consumption deduction, multi-slab tariff calculations, prepaid rebates, and month-end true-up reconciliation."
-      - "Work with developers, QA, utility officials, and field staff to gather requirements and document BRDs and FRDs."
-      - "Plan and run User Acceptance Testing (UAT) before releases to verify RC/DC triggers, tariff rules, billing calculations, and edge cases."
-      - "Supported the initial Pilot Go-Live (1.35M+ consumers) through full Bihar Go-Live—helping onboard users, log field issues, and clear adoption blockers."
+      - "Supervise RMS workflows touching Bihar's ~2 Cr consumer base across postpaid, prepaid, and SD consumer categories."
+      - "Hold full functional ownership of RC/DC (reconnection and disconnection) operations, managing workflows across 10+ lakh (~13–14 lakh) consumers."
+      - "Contribute to daily prepaid billing operations (~13–14 lakh to 20 lakh consumers billed daily)—supporting requirements, issue analysis, and release testing."
+      - "Work with developers, QA, utility officials, and field staff to gather requirements, write BRDs/FRDs, and run UAT cycles before releases."
+      - "Supported the rollout from the initial 1.35M+ Pilot Go-Live to statewide Bihar Go-Live by onboarding users, triaging field tickets, and clearing blockers."
   - company: "Mitt Arv"
     location: "Hyderabad, Telangana, India"
     role: "Project Analyst"
@@ -91,8 +91,8 @@ projects:
     role: "Creator & Developer"
     status: "Python / SQL Tool"
     summary: >-
-      Built a Python and SQL billing engine to model prepaid daily deductions, postpaid slab
-      tariffs, and month-end reconciliation checks, cutting down manual spreadsheet checking during testing.
+      Built a personal Python and SQL billing tool to test prepaid daily deductions, postpaid slab
+      tariffs, and month-end ToD true-ups, reducing manual spreadsheet checks during analysis.
     capabilities:
       - "Prepaid daily deduction and negative-balance grace checks"
       - "Postpaid slab-wise tariff, fixed-charge, and ToD true-up calculation"
@@ -102,22 +102,22 @@ projects:
       - "SQL"
       - "Tariff Rule Checks"
       - "Billing QA"
-  - name: "Bihar Utility RMS · RC/DC & Prepaid Rollout"
+  - name: "Bihar Utility RMS · RC/DC & Multi-Segment Rollout"
     role: "Junior Business Analyst"
-    status: "Live (~2 Cr Bihar · 10+ Lakh Scope)"
+    status: "Live (~2 Cr Bihar Base)"
     summary: >-
-      Handled requirements documentation, RC/DC and daily prepaid RC workflows, UAT sign-off, and
-      rollout support from the 1.35M+ Pilot Go-Live to statewide Bihar Go-Live (~2 Cr platform base,
-      10+ lakh consumers under direct scope).
+      Supported statewide Bihar utility Go-Live (~2 Cr consumers across postpaid, prepaid, and SD),
+      with full supervision of RC/DC (~13–14 lakh scope) and ongoing contribution to daily prepaid
+      billing (~13–20 lakh daily consumers).
     capabilities:
-      - "Defined BRD/FRD specs for RC/DC, daily prepaid RC, daily deduction, and reconciliation rules"
-      - "Ran UAT cycles with QA, product, and field operations teams"
-      - "Triaged go-live issues and tracked usability fixes from field feedback"
+      - "Full BRD/FRD and operational ownership for RC/DC (reconnection/disconnection) workflows"
+      - "Requirements support and UAT validation for daily prepaid, postpaid, and SD modules"
+      - "Go-live issue triage and field coordination from 1.35M+ pilot through statewide rollout"
     stack:
       - "RMS"
-      - "RC/DC & Prepaid RC"
-      - "UAT"
-      - "SQL & Jira"
+      - "RC/DC Supervision"
+      - "Prepaid / Postpaid / SD"
+      - "UAT & SQL"
 
 education_certifications:
   - title: "Certified Associate in Project Management (CAPM)"

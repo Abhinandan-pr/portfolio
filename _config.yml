@@ -8,6 +8,9 @@ url: "https://abhinandan-pr.github.io"
 baseurl: "/portfolio"
 lang: "en-IN"
 timezone: "Asia/Kolkata"
+logo: "/assets/images/abhinandan-logo.png"
+# Paste your Google Search Console verification meta content token below when verifying the site:
+google_site_verification: ""
 
 author:
   name: "Abhinandan"
@@ -53,10 +56,12 @@ defaults:
     values:
       layout: "case_study"
       author: "Abhinandan"
+      image: "/assets/images/abhinandan-logo.png"
   - scope:
       path: ""
     values:
       layout: "page"
+      image: "/assets/images/abhinandan-logo.png"
 
 plugins:
   - jekyll-seo-tag

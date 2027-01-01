@@ -17,8 +17,8 @@ layout: null
     "url": {{ "/portfolio/experience/" | relative_url | jsonify }},
     "type": "Portfolio",
     "domain": "Fluentgrid · Mitt Arv",
-    "description": "Junior Business Analyst handling RC/DC and daily prepaid RC for 10+ lakh consumers across Bihar Go-Live (~2 Cr base).",
-    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System RCDC RC DC daily prepaid RC daily deduction tariff slabs reconciliation UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Reporting"
+    "description": "Junior Business Analyst covering ~2 Cr Bihar consumers (postpaid, prepaid, SD), with full RC/DC supervision (~13-14L) and daily prepaid billing support (~13-20L).",
+    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System RCDC RC DC reconnection disconnection postpaid prepaid SD daily billing UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Reporting"
   },
   {
     "title": "VoltEngine Library & Utility Projects",

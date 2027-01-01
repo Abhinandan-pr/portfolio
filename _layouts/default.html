@@ -6,6 +6,45 @@
   <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   {% seo %}
   {% feed_meta %}
+  {% if site.google_site_verification != "" %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  {% endif %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ site.data.profile.name | jsonify }},
+    "jobTitle": "Business Analyst",
+    "description": {{ site.description | jsonify }},
+    "url": {{ "/" | absolute_url | jsonify }},
+    "email": "mailto:{{ site.data.profile.email }}",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Patna",
+      "addressRegion": "Bihar",
+      "addressCountry": "IN"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Fluentgrid Limited"
+    },
+    "knowsAbout": [
+      "Business Analysis",
+      "Revenue Management Systems (RMS)",
+      "Smart Metering (AMI/MDM)",
+      "Prepaid and Postpaid Utility Billing",
+      "RC/DC Operations",
+      "BRD and FRD Documentation",
+      "User Acceptance Testing (UAT)",
+      "SQL",
+      "Jira"
+    ],
+    "sameAs": [
+      {{ site.data.profile.github_url | jsonify }}{% if site.data.profile.linkedin_url != "" %},
+      {{ site.data.profile.linkedin_url | jsonify }}{% endif %}
+    ]
+  }
+  </script>
   <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

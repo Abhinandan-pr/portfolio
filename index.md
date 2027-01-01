@@ -12,9 +12,9 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
       <p class="hero-lead">
         Working across utility billing systems and project analytics since March 2024
         ({% include exp_duration.html mode="full" %}). At <strong>Fluentgrid Limited</strong>,
-        I support Bihar's statewide utility go-live (<strong>~2 Cr consumer base</strong>) and
-        handle <strong>RC/DC and daily prepaid RC for 10+ lakh consumers</strong>—along with
-        prepaid daily deduction, tariff slabs, month-end reconciliation, and UAT delivery.
+        my work spans Bihar's <strong>~2 Cr consumer base</strong> across postpaid, prepaid, and SD
+        consumers—with <strong>full supervision of RC/DC</strong> (10+ lakh / ~13–14L scope)
+        and active contribution to <strong>daily prepaid billing</strong> (~13–20 lakh consumers daily).
       </p>
       <div class="hero-cta-row">
         <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">View Resume &amp; Portfolio</a>
@@ -47,12 +47,12 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
             <dd>Project Analyst · Mitt Arv (2024 – 2025)</dd>
           </div>
           <div class="dossier-row">
-            <dt>Direct Scope</dt>
-            <dd>10+ Lakh Consumers · RC/DC &amp; Daily Prepaid RC</dd>
+            <dt>Full Supervision</dt>
+            <dd>RC/DC Operations · 10+ Lakh (~13–14L) Consumers</dd>
           </div>
           <div class="dossier-row">
-            <dt>Billing &amp; Go-Live</dt>
-            <dd>~2 Cr Bihar Base · Daily Deduction, Slabs &amp; Reconciliation</dd>
+            <dt>Platform &amp; Daily Billing</dt>
+            <dd>~2 Cr Bihar Base (Postpaid, Prepaid &amp; SD) · ~13–20L Daily Prepaid</dd>
           </div>
           <div class="dossier-row">
             <dt>Billing Project</dt>
@@ -95,7 +95,7 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
       <div>
         <p class="section-eyebrow">Case Studies</p>
         <h2 class="section-title">Billing &amp; Smart Metering Notes</h2>
-        <p class="section-sub">Practical write-ups from my work with prepaid daily deduction, ToD reconciliation, and meter read validation—including a ToD rate comparison and a VEE validation BRD/PRD with an interactive demo.</p>
+        <p class="section-sub">Practical write-ups based on utility billing and RC/DC edge cases—including a prepaid ToD rate comparison and a pre-billing VEE validation BRD/PRD with an interactive demo.</p>
       </div>
       <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
     </div>

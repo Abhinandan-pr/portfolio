@@ -6,7 +6,7 @@ Live site: [https://abhinandan-pr.github.io/portfolio/](https://abhinandan-pr.gi
 
 ## Contents
 
-- **Portfolio & Resume (`portfolio/`)**: Work experience at Fluentgrid Limited (Bihar's ~2 Cr statewide Go-Live after the 1.35M+ Pilot, with 10+ lakh consumers under RC/DC and daily prepaid RC scope) and Mitt Arv, VoltEngine billing tool, skills, education, and certifications.
+- **Portfolio & Resume (`portfolio/`)**: Work experience at Fluentgrid Limited (Bihar's ~2 Cr consumer base across postpaid, prepaid, and SD, with full RC/DC supervision for ~13–14 lakh consumers and daily prepaid billing support for ~13–20 lakh consumers) and Mitt Arv, VoltEngine billing tool, skills, education, and certifications.
 - **Case Studies (`_case_studies/`)**:
   - *Prepaid Smart Billing: Daily ToD vs. Daily Flat Rate* (with calculation breakdown PDF)
   - *Pre-Billing VEE & Anomaly Check* (BRD, PRD, and interactive prototype)
