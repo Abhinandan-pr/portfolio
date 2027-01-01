@@ -14,9 +14,10 @@ career_start_label: "Mar 2024"
 
 summary: >-
   Business Analyst working across utility billing systems, stakeholder coordination, and project
-  analytics since March 2024. At Fluentgrid Limited, I manage an RMS module for Bihar's statewide
-  utility operations (~2 Cr consumer base, ~10L consumers in my direct scope), focusing on prepaid
-  daily deduction, tariff slabs, month-end reconciliation, and UAT delivery.
+  analytics since March 2024. At Fluentgrid Limited, I support Bihar's statewide utility Go-Live
+  (~2 Cr consumer base) and directly handle RC/DC (reconnection/disconnection) and daily prepaid
+  RC workflows for 10+ lakh consumers—along with prepaid daily deduction, tariff slabs, month-end
+  reconciliation, and UAT delivery.
 
 highlights:
   - value: "Auto"
@@ -25,10 +26,10 @@ highlights:
     is_dynamic_experience: true
   - value: "~2 Cr"
     label: "Bihar Go-Live Base"
-    detail: "~10L consumers handled directly (1.35M+ at Pilot)"
-  - value: "Prepaid RMS"
-    label: "Billing & Tariff Focus"
-    detail: "Daily deduction, tariff slabs & month-end reconciliation"
+    detail: "10+ lakh consumers in my RC/DC & daily prepaid RC scope"
+  - value: "RC/DC & Prepaid"
+    label: "Billing & Metering Focus"
+    detail: "Daily prepaid RC, daily deduction, tariff slabs & reconciliation"
   - value: "BRD to UAT"
     label: "BA Lifecycle Work"
     detail: "Requirements, testing & go-live support"
@@ -39,9 +40,9 @@ competencies:
       - "BRD & FRD Documentation"
       - "User Acceptance Testing (UAT)"
       - "Revenue Management Systems (RMS)"
+      - "RC/DC & Daily Prepaid RC"
       - "Prepaid Daily Deduction & Reconciliation"
       - "Tariff Slabs & Smart Metering (AMI / MDM)"
-      - "State Utility Operations"
   - group: "Delivery & Stakeholders"
     items:
       - "Agile & Waterfall SDLC"
@@ -65,12 +66,12 @@ experience:
     period: "March 2025 – Present"
     start_date: "2025-03-01"
     end_date: ""
-    impact_tag: "Bihar Go-Live (~2 Cr Base · ~10L Handled)"
+    impact_tag: "Bihar Go-Live (~2 Cr Base · 10+ Lakh RC/DC Scope)"
     bullets:
-      - "Manage a core module in the Revenue Management System (RMS) supporting statewide Bihar utility operations (~2 Cr total consumer base, with ~10 lakh consumers handled directly under my scope)."
+      - "Manage a core RMS module supporting Bihar's statewide utility Go-Live (~2 Cr total consumer base), directly handling RC/DC (reconnection/disconnection) and daily prepaid RC for 10+ lakh consumers."
       - "Work on prepaid billing rules—covering daily consumption deduction, multi-slab tariff calculations, prepaid rebates, and month-end true-up reconciliation."
       - "Work with developers, QA, utility officials, and field staff to gather requirements and document BRDs and FRDs."
-      - "Plan and run User Acceptance Testing (UAT) before releases to verify tariff rules, billing calculations, and edge cases."
+      - "Plan and run User Acceptance Testing (UAT) before releases to verify RC/DC triggers, tariff rules, billing calculations, and edge cases."
       - "Supported the initial Pilot Go-Live (1.35M+ consumers) through full Bihar Go-Live—helping onboard users, log field issues, and clear adoption blockers."
   - company: "Mitt Arv"
     location: "Hyderabad, Telangana, India"
@@ -101,20 +102,20 @@ projects:
       - "SQL"
       - "Tariff Rule Checks"
       - "Billing QA"
-  - name: "Bihar Utility RMS Module & Rollout"
+  - name: "Bihar Utility RMS · RC/DC & Prepaid Rollout"
     role: "Junior Business Analyst"
-    status: "Live (~2 Cr Bihar · ~10L Scope)"
+    status: "Live (~2 Cr Bihar · 10+ Lakh Scope)"
     summary: >-
-      Handled requirements documentation, prepaid billing validation, UAT sign-off, and rollout
-      support from the 1.35M+ Pilot Go-Live to statewide Bihar Go-Live (~2 Cr platform base,
-      ~10 lakh consumers handled directly).
+      Handled requirements documentation, RC/DC and daily prepaid RC workflows, UAT sign-off, and
+      rollout support from the 1.35M+ Pilot Go-Live to statewide Bihar Go-Live (~2 Cr platform base,
+      10+ lakh consumers under direct scope).
     capabilities:
-      - "Translated prepaid daily deduction, tariff slab, and reconciliation rules into BRD/FRD specs"
+      - "Defined BRD/FRD specs for RC/DC, daily prepaid RC, daily deduction, and reconciliation rules"
       - "Ran UAT cycles with QA, product, and field operations teams"
       - "Triaged go-live issues and tracked usability fixes from field feedback"
     stack:
       - "RMS"
-      - "Prepaid Billing"
+      - "RC/DC & Prepaid RC"
       - "UAT"
       - "SQL & Jira"
 

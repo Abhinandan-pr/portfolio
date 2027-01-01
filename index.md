@@ -12,9 +12,9 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
       <p class="hero-lead">
         Working across utility billing systems and project analytics since March 2024
         ({% include exp_duration.html mode="full" %}). At <strong>Fluentgrid Limited</strong>,
-        I manage an RMS module for Bihar's statewide go-live (<strong>~2 Cr consumer base</strong>,
-        with <strong>~10 lakh consumers</strong> under my scope)—covering prepaid daily deduction,
-        tariff slabs, month-end reconciliation, and UAT delivery.
+        I support Bihar's statewide utility go-live (<strong>~2 Cr consumer base</strong>) and
+        handle <strong>RC/DC and daily prepaid RC for 10+ lakh consumers</strong>—along with
+        prepaid daily deduction, tariff slabs, month-end reconciliation, and UAT delivery.
       </p>
       <div class="hero-cta-row">
         <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">View Resume &amp; Portfolio</a>
@@ -47,12 +47,12 @@ description: "Portfolio, work experience, and case studies by Abhinandan — Bus
             <dd>Project Analyst · Mitt Arv (2024 – 2025)</dd>
           </div>
           <div class="dossier-row">
-            <dt>Prepaid &amp; RMS Focus</dt>
-            <dd>Daily Deduction, Tariff Slabs &amp; Month-End Reconciliation</dd>
+            <dt>Direct Scope</dt>
+            <dd>10+ Lakh Consumers · RC/DC &amp; Daily Prepaid RC</dd>
           </div>
           <div class="dossier-row">
-            <dt>Go-Live Scale</dt>
-            <dd>~2 Cr Bihar Base · ~10L Consumers Handled (1.35M+ Pilot)</dd>
+            <dt>Billing &amp; Go-Live</dt>
+            <dd>~2 Cr Bihar Base · Daily Deduction, Slabs &amp; Reconciliation</dd>
           </div>
           <div class="dossier-row">
             <dt>Billing Project</dt>
