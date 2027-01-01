@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Experience & Utility Delivery"
-eyebrow: "Portfolio · Career History"
-description: "Detailed record of RMS product ownership, stakeholder liaison, UAT leadership, and agile project analytics across Fluentgrid Limited and Mitt Arv."
+title: "Work Experience"
+eyebrow: "Portfolio · Experience"
+description: "RMS module work, requirements gathering, UAT testing, and project analytics across Fluentgrid Limited and Mitt Arv."
 permalink: /portfolio/experience/
 ---
 
@@ -29,6 +29,6 @@ permalink: /portfolio/experience/
 </div>
 
 <div class="hero-cta-row" style="margin-top: 32px;">
-  <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-primary">Explore Pre-Billing VEE Gatekeeper (BRD, PRD &amp; Demo) →</a>
-  <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-secondary">Read Daily ToD vs. Flat Rate Study →</a>
+  <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-primary">Pre-Billing VEE Case Study (BRD, PRD &amp; Demo) →</a>
+  <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-secondary">Daily ToD vs. Flat Rate Comparison →</a>
 </div>

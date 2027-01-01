@@ -1,23 +1,23 @@
 ---
 layout: default
-title: "Business Analyst · Utility RMS, Smart Metering & Billing Systems"
-description: "Professional portfolio and case studies by Abhinandan — Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM), and utility billing."
+title: "Business Analyst · Utility RMS & Smart Metering"
+description: "Portfolio, work experience, and case studies by Abhinandan — Business Analyst with ~2 years of experience in Revenue Management Systems (RMS), smart metering, and project analytics."
 ---
 
 <section class="hero-section">
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="section-eyebrow">Business Analyst · Utility RMS &amp; Smart Metering</p>
-      <h1 class="hero-title">Translating utility regulations into resilient billing &amp; smart metering systems.</h1>
+      <h1 class="hero-title">Working on utility billing rules, smart metering data, and RMS delivery.</h1>
       <p class="hero-lead">
-        Business Analyst specializing in <strong>Revenue Management Systems (RMS)</strong>,
-        <strong>Smart Metering (AMI/MDM)</strong>, and end-to-end SDLC delivery—supporting
-        <strong>1.35M+ electricity consumers</strong> at pilot go-live and leading development
-        of the <strong>VoltEngine</strong> automated billing library.
+        I'm a Business Analyst with around two years of experience across project analytics
+        and government utility operations. At <strong>Fluentgrid Limited</strong>, I manage
+        an RMS billing module, write BRD/FRD specs, run UAT cycles, and supported the pilot
+        go-live for <strong>1.35M+ electricity consumers</strong>.
       </p>
       <div class="hero-cta-row">
-        <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">View Full Portfolio &amp; Resume</a>
-        <a href="{{ '/case-studies/' | relative_url }}" class="btn btn-secondary">Explore Case Studies</a>
+        <a href="{{ '/portfolio/' | relative_url }}" class="btn btn-primary">View Resume &amp; Portfolio</a>
+        <a href="{{ '/case-studies/' | relative_url }}" class="btn btn-secondary">Read Case Studies</a>
         <a href="{{ site.data.profile.resume_pdf | relative_url }}" class="btn btn-secondary" download>Download Resume (PDF)</a>
       </div>
       <div class="hero-meta-bar">
@@ -30,10 +30,10 @@ description: "Professional portfolio and case studies by Abhinandan — Business
     </div>
 
     <div class="hero-visual">
-      <aside class="hero-dossier-card" aria-label="Executive profile summary">
+      <aside class="hero-dossier-card" aria-label="Quick profile summary">
         <div class="dossier-head">
-          <span class="dossier-kicker">Executive Profile</span>
-          <span class="dossier-status">Open to Utility BA &amp; Product Roles</span>
+          <span class="dossier-kicker">Quick Summary</span>
+          <span class="dossier-status">~2 Years Experience</span>
         </div>
 
         <dl class="dossier-list">
@@ -42,20 +42,24 @@ description: "Professional portfolio and case studies by Abhinandan — Business
             <dd>Junior Business Analyst · Fluentgrid Limited</dd>
           </div>
           <div class="dossier-row">
-            <dt>Core Domain</dt>
-            <dd>Government Utility RMS, Prepaid/Postpaid Billing &amp; AMI</dd>
+            <dt>Previous Role</dt>
+            <dd>Project Analyst · Mitt Arv (2024 – 2025)</dd>
           </div>
           <div class="dossier-row">
-            <dt>Flagship Scale</dt>
-            <dd>1.35M+ Electricity Consumers Supported at Pilot Go-Live</dd>
+            <dt>Domain</dt>
+            <dd>Utility RMS, Prepaid/Postpaid Billing &amp; AMI</dd>
           </div>
           <div class="dossier-row">
-            <dt>Technical Lead</dt>
-            <dd>VoltEngine Library (Tariff &amp; Billing Validation Engine)</dd>
+            <dt>Go-Live Scale</dt>
+            <dd>1.35M+ Electricity Consumers at Pilot Rollout</dd>
+          </div>
+          <div class="dossier-row">
+            <dt>Billing Project</dt>
+            <dd>VoltEngine (Python/SQL Tariff &amp; Validation Tool)</dd>
           </div>
           <div class="dossier-row">
             <dt>Education</dt>
-            <dd>MBA — Finance · Google Data Analytics · PMI CAPM (2026)</dd>
+            <dd>MBA — Finance · Google Data Analytics · CAPM (In Progress)</dd>
           </div>
         </dl>
 
@@ -68,7 +72,7 @@ description: "Professional portfolio and case studies by Abhinandan — Business
   </div>
 </section>
 
-<section class="metrics-band" aria-label="Core impact highlights">
+<section class="metrics-band" aria-label="Experience overview">
   <div class="container metrics-grid">
     {% for item in site.data.profile.highlights %}
       <div class="metric-item">
@@ -84,9 +88,9 @@ description: "Professional portfolio and case studies by Abhinandan — Business
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-eyebrow">Authored Case Studies</p>
-        <h2 class="section-title">Architectural Studies &amp; Live Gatekeeper Demo</h2>
-        <p class="section-sub">Real-world smart billing and pre-billing VEE work—including a live interactive ML anomaly gatekeeper simulator, BRD/PRD, and downloadable financial breakdown.</p>
+        <p class="section-eyebrow">Case Studies</p>
+        <h2 class="section-title">Billing &amp; Smart Metering Notes</h2>
+        <p class="section-sub">Practical write-ups from my work with prepaid tariffs and meter read validation—including a ToD rate comparison and a VEE validation BRD/PRD with an interactive demo.</p>
       </div>
       <a href="{{ '/case-studies/' | relative_url }}" class="section-link">All case studies →</a>
     </div>
@@ -103,9 +107,9 @@ description: "Professional portfolio and case studies by Abhinandan — Business
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-eyebrow">Career Track Record</p>
-        <h2 class="section-title">Professional Experience</h2>
-        <p class="section-sub">End-to-end BRD/FRD ownership, UAT leadership, and agile project delivery across enterprise utility operations.</p>
+        <p class="section-eyebrow">Work History</p>
+        <h2 class="section-title">Experience</h2>
+        <p class="section-sub">Two years across project analytics at Mitt Arv and utility RMS delivery at Fluentgrid Limited.</p>
       </div>
       <a href="{{ '/portfolio/experience/' | relative_url }}" class="section-link">Full experience →</a>
     </div>
@@ -138,10 +142,10 @@ description: "Professional portfolio and case studies by Abhinandan — Business
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-eyebrow">Capabilities</p>
-        <h2 class="section-title">Core Competencies &amp; Toolkit</h2>
+        <p class="section-eyebrow">Skills</p>
+        <h2 class="section-title">Skills &amp; Tools</h2>
       </div>
-      <a href="{{ '/portfolio/skills/' | relative_url }}" class="section-link">Full skills matrix →</a>
+      <a href="{{ '/portfolio/skills/' | relative_url }}" class="section-link">View all skills →</a>
     </div>
 
     <div class="comp-grid">

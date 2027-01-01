@@ -1,6 +1,5 @@
 name: "Abhinandan"
 title: "Business Analyst · Utility RMS & Smart Metering"
-publication_brand: "Utility Intelligence"
 location: "Patna, Bihar, India"
 email: "abhinandanroy165@gmail.com"
 phone: "+91-7979960227"
@@ -9,50 +8,48 @@ linkedin_url: "" # Add your LinkedIn profile URL (e.g. https://www.linkedin.com/
 resume_pdf: "/assets/docs/Abhinandan_Business_Analyst_Resume.pdf"
 
 summary: >-
-  Business Analyst with a strong foundation in utility billing systems, stakeholder management,
-  and end-to-end product delivery, specializing in translating complex regulatory and operational
-  requirements into scalable solutions across Revenue Management Systems (RMS) and Smart Metering.
-  Experienced in authoring BRD/FRDs, leading User Acceptance Testing (UAT), managing issue resolution,
-  and supporting 1.35M+ electricity consumers at go-live.
+  Business Analyst with ~2 years of experience across utility billing systems, stakeholder
+  coordination, and project analytics. Currently working on Revenue Management Systems (RMS)
+  and Smart Metering at Fluentgrid Limited—writing BRDs and FRDs, running UAT cycles, and
+  supporting a pilot rollout covering 1.35M+ electricity consumers.
 
 highlights:
+  - value: "~2 Years"
+    label: "BA & Analytics Experience"
+    detail: "Fluentgrid Limited & Mitt Arv"
   - value: "1.35M+"
-    label: "Electricity Consumers Supported"
-    detail: "Pilot Go-Live of government utility RMS platform"
+    label: "Consumers at Pilot Go-Live"
+    detail: "Government utility RMS rollout"
   - value: "RMS & AMI"
-    label: "Core Utility Domain"
-    detail: "Prepaid/postpaid billing, tariff slabs & smart metering"
-  - value: "BRD → UAT"
-    label: "End-to-End Ownership"
-    detail: "Regulatory translation to production release validation"
-  - value: "VoltEngine"
-    label: "Lead Developer"
-    detail: "Automated tariff validation & utility billing engine"
+    label: "Domain Focus"
+    detail: "Prepaid/postpaid billing & tariff rules"
+  - value: "BRD to UAT"
+    label: "BA Lifecycle Work"
+    detail: "Requirements, testing & release support"
 
 competencies:
   - group: "Business Analysis & Domain"
     items:
-      - "Requirement Gathering (BRD/FRD)"
+      - "BRD & FRD Documentation"
       - "User Acceptance Testing (UAT)"
       - "Revenue Management Systems (RMS)"
       - "Prepaid & Postpaid Billing"
       - "Smart Metering (AMI / MDM)"
-      - "Government Utility Operations"
-  - group: "Project Delivery"
+      - "Tariff & Slab Validation"
+  - group: "Delivery & Stakeholders"
     items:
-      - "Agile & Waterfall Methodologies"
-      - "Software Development Life Cycle (SDLC)"
-      - "Stakeholder Liaison"
-      - "Go-Live Support"
-      - "Risk & Issue Tracking"
-      - "Sprint Analysis"
-  - group: "Tools & Analytics"
+      - "Agile & Waterfall SDLC"
+      - "Stakeholder Coordination"
+      - "Go-Live & Rollout Support"
+      - "Issue Triage & Tracking"
+      - "Sprint Reporting"
+  - group: "Tools & Data"
     items:
       - "Jira & Sprint Dashboards"
-      - "SQL & Data Analytics"
+      - "SQL"
+      - "Excel & Reporting"
       - "Process Flow Mapping"
-      - "Field-Data Usability Optimization"
-      - "Excel & Executive Dashboards"
+      - "Python (Scripting)"
 
 experience:
   - company: "Fluentgrid Limited"
@@ -62,50 +59,48 @@ experience:
     period: "March 2025 – Present"
     impact_tag: "1.35M+ Consumers Go-Live"
     bullets:
-      - "Own and manage a complete module in the RMS (Revenue Management System) product tailored for large-scale government utility operations."
-      - "Act as primary liaison between development teams and complex stakeholders—including government officials and field consumers—to gather, analyze, and document detailed business requirements."
-      - "Lead end-to-end User Acceptance Testing (UAT) cycles, validating functional accuracy, tariff rules, and performance criteria prior to release."
-      - "Played a critical role in the Pilot Go-Live of the RMS platform supporting 1.35M+ electricity consumers by onboarding users, resolving adoption blockers, and ensuring a smooth transition."
-      - "Collaborate cross-functionally with product, QA, and implementation teams while leveraging field data to continuously improve system usability and consumer experience."
+      - "Manage a core module in the Revenue Management System (RMS) product used for state government electricity utility operations."
+      - "Work with developers, QA, utility officials, and field staff to gather requirements and document BRDs and FRDs."
+      - "Plan and run User Acceptance Testing (UAT) before releases to verify tariff rules, billing calculations, and edge cases."
+      - "Supported the Pilot Go-Live of the RMS platform for 1.35M+ electricity consumers—helping onboard users, log field issues, and clear adoption blockers."
+      - "Review field feedback and support ticket trends with product and QA teams to fix usability issues in daily billing workflows."
   - company: "Mitt Arv"
     location: "Hyderabad, Telangana, India"
     role: "Project Analyst"
     employment_type: "Full-Time"
     period: "March 2024 – February 2025"
-    impact_tag: "Agile Delivery & Analytics"
+    impact_tag: "Agile Reporting & Jira"
     bullets:
-      - "Collaborated full-time with cross-functional teams to analyze project and operational data, translating findings into actionable insights for leadership decision-making."
-      - "Designed and maintained Jira dashboards and analytical reports to monitor milestone progress, surface delivery risks early, and drive timely issue resolution."
-      - "Conducted comprehensive Sprint analysis, providing data-backed recommendations for resource allocation, backlog prioritization, and timeline optimization."
+      - "Worked with product and engineering teams to review project and operations data and prepare regular status updates."
+      - "Built and maintained Jira dashboards and reports to track sprint milestones, spot delivery risks early, and follow up on blockers."
+      - "Tracked sprint velocity and workload data to support backlog prioritization, resource planning, and timeline estimates."
 
 projects:
   - name: "VoltEngine Library"
-    role: "Lead Developer"
-    status: "Production Library"
+    role: "Creator & Developer"
+    status: "Python / SQL Tool"
     summary: >-
-      Architected and deployed an automated utility billing engine handling complex prepaid and
-      postpaid scenarios, multi-tier tariff slabs, and regulatory billing validations to
-      significantly reduce manual processing overhead.
+      Built a Python and SQL billing engine to model prepaid daily deductions, postpaid slab
+      tariffs, and bill validation checks, cutting down manual spreadsheet checking during testing.
     capabilities:
-      - "Prepaid daily deduction & negative-balance grace logic"
-      - "Postpaid slab-wise tariff & fixed-charge calculation"
-      - "Automated bill determinant validation & audit trails"
+      - "Prepaid daily deduction and negative-balance grace checks"
+      - "Postpaid slab-wise tariff and fixed-charge calculation"
+      - "Automated bill determinant checks and audit logs"
     stack:
       - "Python"
       - "SQL"
-      - "Tariff Rule Engine"
-      - "Billing QA Automation"
+      - "Tariff Rule Checks"
+      - "Billing QA"
   - name: "Government Utility RMS Module & Pilot Rollout"
-    role: "Business Analyst & Module Owner"
-    status: "1.35M+ Consumers Live"
+    role: "Junior Business Analyst"
+    status: "Live (1.35M+ Consumers)"
     summary: >-
-      Owned end-to-end functional delivery of a core Revenue Management System (RMS) module—from
-      BRD/FRD specification and UAT sign-off through field onboarding and post-launch optimization
-      for over 1.35M electricity consumers.
+      Handled requirements documentation, UAT sign-off, and rollout support for a core RMS
+      module across more than 1.35M electricity connections.
     capabilities:
-      - "Regulatory tariff & billing workflow translation (BRD/FRD)"
-      - "Cross-functional UAT execution with QA, product & field teams"
-      - "Live adoption blocker triage & field-data usability optimization"
+      - "Translated regulatory tariff and billing workflows into BRD/FRD specs"
+      - "Ran UAT cycles with QA, product, and field operations teams"
+      - "Triaged go-live issues and tracked usability fixes from field feedback"
     stack:
       - "RMS"
       - "Smart Metering"
@@ -115,7 +110,7 @@ projects:
 education_certifications:
   - title: "Certified Associate in Project Management (CAPM)"
     issuer: "Project Management Institute (PMI)"
-    period: "In Progress (Target: 2026)"
+    period: "In Progress"
     type: "Certification"
   - title: "Master of Business Administration (MBA) — Finance"
     issuer: "College of Commerce"

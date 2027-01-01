@@ -1,38 +1,38 @@
 ---
-title: "Pre-Billing VEE Gatekeeper & ML Anomaly Detection Engine (BRD, PRD & Live Demo)"
-sector: "Smart Metering · RMS & ML"
-scale: "10 Lakh Daily Reads Target"
+title: "Pre-Billing VEE & Anomaly Check (BRD, PRD & Interactive Demo)"
+sector: "Smart Metering · RMS & VEE"
+scale: "Daily Prepaid Billing"
 summary: >-
-  Combined Business Requirements Document (BRD), Product Requirements Document (PRD), and interactive
-  AI/ML anomaly gatekeeper demo positioned between HES/MDM ingestion and the daily prepaid RMS billing engine.
+  BRD, PRD, and interactive prototype for checking smart meter reads between HES/MDM ingestion
+  and daily prepaid RMS billing—catching faulty spikes before they trigger false disconnections.
 metrics:
   - value: ">95%"
     label: "False RCDC Prevention Target"
   - value: ">85%"
-    label: "Auto-Resolution Rate"
+    label: "Auto-Validation Target"
   - value: "<5%"
-    label: "False Alarm Rate"
+    label: "False Flag Rate"
 ---
 
-## Interactive AI/ML Gatekeeper Demo
+## Interactive VEE Check Demo
 
-Test the **4-Stage Pre-Billing VEE Gatekeeper & Anomaly Detection Engine** directly in your browser. Select a realistic utility fault scenario below or adjust meter telemetry parameters to inspect how **Layer 1 Deterministic Rules** (`VEE-01` to `VEE-05`), **Layer 2 ML Anomaly Classification** (comparing consumer spike magnitude against Distribution Transformer peer load ratio), and **Tiered Auto-Estimation** protect prepaid wallets from false Remote Disconnection (`RCDC`).
+Try the **Pre-Billing VEE & Anomaly Check** prototype below. Pick a sample fault scenario or adjust the meter numbers to see how **Layer 1 hard rules** (`VEE-01` to `VEE-05`), **Layer 2 peer comparison** (checking a consumer's spike against other meters on the same Distribution Transformer), and **provisional estimation** work before daily wallet deduction.
 
 <div id="vee-ml-demo" class="vee-demo-shell">
   <div class="vee-demo-header">
-    <h3>Live VEE + ML Decision Gate Simulator</h3>
-    <span class="card-code">Client-Side Tabular Scoring Engine</span>
+    <h3>VEE Check Prototype</h3>
+    <span class="card-code">Browser Simulation (Rules + Peer Check)</span>
   </div>
 
   <div class="vee-presets" role="group" aria-label="Test scenarios">
-    <button type="button" class="vee-preset-btn" data-preset="ml_fault">Layer 2 ML: Isolated Fault</button>
-    <button type="button" class="vee-preset-btn" data-preset="ml_genuine">Layer 2 ML: Heatwave Surge</button>
+    <button type="button" class="vee-preset-btn" data-preset="ml_fault">Layer 2: Isolated Spike</button>
+    <button type="button" class="vee-preset-btn" data-preset="ml_genuine">Layer 2: Heatwave Surge</button>
     <button type="button" class="vee-preset-btn" data-preset="vee01">VEE-01: Load Cap Breach</button>
     <button type="button" class="vee-preset-btn" data-preset="vee02">VEE-02: Negative Read</button>
     <button type="button" class="vee-preset-btn" data-preset="vee03">VEE-03: Meter Swap</button>
     <button type="button" class="vee-preset-btn" data-preset="vee04">VEE-04: Stuck Meter</button>
     <button type="button" class="vee-preset-btn" data-preset="vee05">VEE-05: Comms Catch-Up</button>
-    <button type="button" class="vee-preset-btn" data-preset="healthy">Healthy Baseline</button>
+    <button type="button" class="vee-preset-btn" data-preset="healthy">Normal Read</button>
   </div>
 
   <div class="vee-demo-grid">
@@ -91,31 +91,31 @@ Test the **4-Stage Pre-Billing VEE Gatekeeper & Anomaly Detection Engine** direc
       </div>
       <div class="vee-field vee-checkbox-field">
         <input id="vee-solar" class="vee-input" type="checkbox">
-        <label for="vee-solar">Solar Net-Meter Consumer (exempts negative net delta)</label>
+        <label for="vee-solar">Solar Net-Meter Consumer (allows negative net delta)</label>
       </div>
     </div>
 
     <div class="vee-output-panel">
       <div class="vee-status-row">
-        <strong style="font-size: 0.9rem;">Gatekeeper Output</strong>
+        <strong style="font-size: 0.9rem;">Validation Result</strong>
         <span id="vee-status-badge" class="vee-status-badge status-held_estimated">HELD_ESTIMATED</span>
       </div>
 
       <div class="vee-kv-list">
-        <div class="vee-kv"><strong>Triggered Layer</strong><span id="vee-out-layer">-</span></div>
+        <div class="vee-kv"><strong>Rule / Layer</strong><span id="vee-out-layer">-</span></div>
         <div class="vee-kv"><strong>Reason Code</strong><span id="vee-out-reason">-</span></div>
-        <div class="vee-kv"><strong>ML Anomaly Score</strong><span id="vee-out-score">-</span></div>
+        <div class="vee-kv"><strong>Anomaly Score</strong><span id="vee-out-score">-</span></div>
         <div class="vee-kv"><strong>Estimation Method</strong><span id="vee-out-method">-</span></div>
         <div class="vee-kv"><strong>Raw Delta / Charge</strong><span id="vee-out-raw-kwh">-</span></div>
         <div class="vee-kv"><strong>Final Billable / Charge</strong><span id="vee-out-final-kwh">-</span></div>
         <div class="vee-kv"><strong>Overcharge Blocked</strong><span id="vee-out-saved">-</span></div>
-        <div class="vee-kv"><strong>False RCDC Gate</strong><span id="vee-out-rcdc">-</span></div>
+        <div class="vee-kv"><strong>False RCDC Check</strong><span id="vee-out-rcdc">-</span></div>
       </div>
 
       <div class="vee-explain-box" id="vee-out-explain"></div>
 
       <details class="vee-json-details">
-        <summary>Inspect Immutable VEE Output JSON Record</summary>
+        <summary>View Output JSON</summary>
         <pre><code id="vee-out-json"></code></pre>
       </details>
     </div>
@@ -123,14 +123,14 @@ Test the **4-Stage Pre-Billing VEE Gatekeeper & Anomaly Detection Engine** direc
 
   <div class="vee-batch-section">
     <div class="vee-demo-header" style="margin-bottom: 8px;">
-      <h4 style="margin:0; font-family: var(--font-serif); font-size: 1.15rem;">Layer 4: Root-Cause Exception Triage Queue (10-Consumer Batch Simulation)</h4>
-      <button type="button" id="run-batch-triage-btn" class="btn btn-secondary btn-sm">Re-Run Batch Triage</button>
+      <h4 style="margin:0; font-family: var(--font-serif); font-size: 1.15rem;">Grouped Exception Summary (10-Consumer Sample Batch)</h4>
+      <button type="button" id="run-batch-triage-btn" class="btn btn-secondary btn-sm">Re-Run Sample Batch</button>
     </div>
     <div id="batch-kpis" class="vee-batch-kpis"></div>
     <table class="data-table">
       <thead>
         <tr>
-          <th>Root Cause Code</th>
+          <th>Reason Code</th>
           <th>Count</th>
           <th>Blocked Impact</th>
           <th>Disconnection Risk</th>
@@ -146,123 +146,122 @@ Test the **4-Stage Pre-Billing VEE Gatekeeper & Anomaly Detection Engine** direc
 
 ## Business Requirements Document (BRD)
 
-**Document Version:** 1.0 · **Target System:** Pre-Billing VEE Gatekeeper (HES/MDM → RMS Integration Layer)
+**Version:** 1.0 · **Scope:** Pre-Billing VEE Validation (HES/MDM → RMS Integration)
 
-### Business Objectives & Drivers
+### Business Requirements
 
-| BRD ID | Business Requirement | Business Driver & Operational Rationale | Target KPI |
+| BRD ID | Requirement | Why It Matters | Target KPI |
 | --- | --- | --- | --- |
-| **BR-01** | **Pre-Deduction Wallet Protection** | Prevent invalid high-consumption reads (register jumps, MF errors, swap mismatches) from draining prepaid balances and triggering wrongful Remote Disconnection (RCDC). | >95% false disconnection prevention |
-| **BR-02** | **Context-Aware Spike Differentiation** | Distinguish genuine demand surges (heatwaves, festivals) from isolated meter/system faults using Distribution Transformer (DT) peer behavior. | <5% false alarm rate on genuine spikes |
-| **BR-03** | **Automated Fail-Safe Estimation & True-Up** | Supply safe provisional consumption (`ESTIMATED`) when raw reads are quarantined so daily billing continuity is maintained and reconciled upon next verified read. | >85% auto-resolution pass-through |
-| **BR-04** | **Immutable Audit & Baseline Hygiene** | Preserve raw HES reads unchanged for statutory audits while excluding `HELD` / `ANOMALY_FAULT` records from 7d/30d rolling baselines. | 100% audit traceability |
-| **BR-05** | **Root-Cause Exception Triage** | Group held exceptions by root cause and sort by wallet impact (₹) and disconnection risk (`HIGH / MEDIUM / LOW`) to eliminate flat-row manual review bottlenecks. | Faster DISCOM-IT / AMISP SLA triage |
+| **BR-01** | **Hold Faulty Reads Before Deduction** | Stop bad high-consumption reads (register jumps, MF issues, meter-swap mismatches) from draining prepaid wallets and triggering wrongful Remote Disconnection (`RCDC`). | >95% false disconnections prevented |
+| **BR-02** | **Separate Real Spikes from Faults** | Use Distribution Transformer (DT) peer usage to tell genuine demand spikes (summer heatwaves, festivals) apart from isolated meter or data errors. | <5% false flags on real spikes |
+| **BR-03** | **Provisional Estimation & True-Up** | Pass a safe estimated consumption (`ESTIMATED`) when a read is held so daily billing keeps running and settles cleanly on the next valid read. | >85% auto-pass / auto-estimate |
+| **BR-04** | **Preserve Raw Reads & Clean Baselines** | Keep raw HES reads untouched for audits, and exclude `HELD` / `ANOMALY_FAULT` days from 7d/30d rolling averages. | 100% audit trail |
+| **BR-05** | **Group Exceptions by Root Cause** | Group held reads by reason code and sort by rupee impact and disconnection risk (`HIGH / MEDIUM / LOW`) instead of dumping flat rows on billing teams. | Faster DISCOM-IT / AMISP triage |
 
-### Stakeholder Matrix
+### Stakeholders
 
-- **DISCOM Billing & Revenue Assurance Teams:** Define tariff thresholds, review high-risk exceptions, and track statutory subsidy audit cleanliness.
-- **AMISP / HES & MDM Operations:** Investigate communication catch-up dumps, stuck meters, and RF/cellular frame drops surfaced by root-cause queues.
-- **RMS Product, QA & Business Analysts:** Maintain `vee_config` thresholds, execute UAT sign-off on hard rules and estimation fallbacks, and monitor true-up reconciliation.
-- **Prepaid Electricity Consumers:** Protected from overnight balance depletion and wrongful power disconnections.
+- **DISCOM Billing & Revenue Assurance:** Set threshold rules, review high-risk exceptions, and verify subsidy/audit numbers.
+- **AMISP / HES & MDM Operations:** Fix comms catch-up dumps, stuck meters, and frame drops flagged in the exception queue.
+- **RMS Product, QA & Business Analysts:** Maintain threshold configs, run UAT on validation rules and estimation fallbacks, and track true-up accuracy.
+- **Prepaid Electricity Consumers:** Avoid sudden wallet drain and unfair power disconnections.
 
 ### BRD-to-FRD-to-UAT Traceability Matrix
 
-| BRD ID | Mapped PRD/FRD Section | Acceptance / UAT Verification Criterion |
+| BRD ID | Mapped FRD Section | UAT Test Condition |
 | --- | --- | --- |
-| `BR-01` | `FR-1` (`VEE-01`..`VEE-05`) | Injecting a read exceeding `Sanctioned_Load_kW * 24 * 0.90` or within a 3-day swap mismatch outputs `HELD_ESTIMATED` and suppresses RCDC. |
-| `BR-02` | `FR-2` (Layer 2 ML) | A 3.4x spike when DT peer ratio is `2.85x` passes as `GENUINE_SPIKE`; a 4.0x spike when DT peer ratio is `1.03x` holds as `ANOMALY_FAULT`. |
-| `BR-03` | `FR-3` (Tiered Estimation) | Held reads fall back through Tier 1 (Like-Day Avg) → Tier 2 (14d Median × DT ratio) → Tier 3 (Category Peer Avg) and tag `BILLING_BASIS = ESTIMATED`. |
-| `BR-04` | `FR-4` (Immutable Store) | `RAW_CURRENT_READ_KWH` remains unmodified in DB; subsequent `avg_30d_kwh` calculation excludes prior `HELD` dates. |
-| `BR-05` | `FR-5` (Triage Queue) | Exceptions aggregate by `REASON_CODE` with cumulative `PREVENTED_OVERCHARGE_INR` and `HIGH/MEDIUM/LOW` disconnection risk flags. |
+| `BR-01` | `FR-1` (`VEE-01`..`VEE-05`) | A read above `Sanctioned_Load_kW * 24 * 0.90` or within 3 days of a meter swap returns `HELD_ESTIMATED` and blocks RCDC. |
+| `BR-02` | `FR-2` (Layer 2 Check) | A 3.4x spike when DT peers are at `2.85x` passes as `GENUINE_SPIKE`; a 4.0x spike when DT peers are at `1.03x` holds as `ANOMALY_FAULT`. |
+| `BR-03` | `FR-3` (Provisional Estimation) | Held reads fall back through Tier 1 (Like-Day Avg) → Tier 2 (14d Median × DT ratio) → Tier 3 (Category Peer Avg) and mark `BILLING_BASIS = ESTIMATED`. |
+| `BR-04` | `FR-4` (Raw Read & Baseline Rules) | `RAW_CURRENT_READ_KWH` stays unchanged in the table; `avg_30d_kwh` skips prior `HELD` dates. |
+| `BR-05` | `FR-5` (Grouped Exception Queue) | Exceptions group by `REASON_CODE` with total `PREVENTED_OVERCHARGE_INR` and `HIGH/MEDIUM/LOW` risk tags. |
 
 ---
 
 ## Product Requirements Document (PRD)
 
-**Product Name:** Pre-Billing VEE Gatekeeper & Anomaly Detection Engine  
-**Domain:** Smart Metering, AMI (HES/MDM), & Daily Prepaid/Postpaid Utility Billing (RMS)  
-**Version:** 1.0 · **Status:** Draft for Engineering & ML Prototyping
+**Feature:** Pre-Billing VEE & Anomaly Check  
+**Domain:** Smart Metering (HES/MDM) & Daily Prepaid Billing (RMS)  
+**Version:** 1.0 · **Status:** Proposal / Prototype
 
-### 1. Executive Summary
+### 1. Overview
 
-In daily prepaid smart meter billing, there is no 30-day billing buffer to catch corrupted meter readings. When a faulty reading enters the Revenue Management System (RMS)—due to a meter-change mismatch, Multiplication Factor (MF) error, HES packet corruption, or a delayed communication dump—the billing engine deducts an inflated amount overnight. The consumer's wallet immediately drops below zero, triggering an automated **Remote Disconnection (RCDC)** command.
+In daily prepaid billing, there isn't a 30-day monthly cycle buffer to spot a bad meter read before billing. If a corrupted reading reaches the Revenue Management System (RMS)—from a meter-change mismatch, Multiplication Factor (MF) error, HES packet issue, or delayed comms dump—the nightly job deducts the inflated amount, drops the wallet below zero, and fires a **Remote Disconnection (RCDC)** command.
 
-The **Pre-Billing VEE Gatekeeper** is an automated validation and machine learning layer positioned between **HES/MDM data ingestion** and the **RMS Daily Billing Engine**. It inspects incoming daily meter reads in real time or batch, separates genuine high consumption from system/meter faults, holds erroneous reads before wallet deduction, applies safe provisional estimates, and routes verified exceptions to a root-cause triage queue.
+This proposal adds a validation step between **HES/MDM ingestion** and the **RMS daily billing job**. It checks incoming reads, separates real demand spikes from isolated faults using transformer peer data, holds bad reads before wallet deduction, applies a provisional estimate, and groups exceptions for operations teams.
 
-### 2. Problem Statement & Business Impact
+### 2. Problem & Pain Points
 
-#### Current Pain Points
-1. **Instant False Disconnections:** A single corrupted cumulative register jump or meter-swap misconfiguration drains a prepaid consumer’s balance in one billing cycle, causing immediate power disconnection.
-2. **Manual Outsort Bottlenecks:** Existing static threshold checks flag thousands of bills without distinguishing between a genuine summer AC spike and a meter fault, forcing billing teams to review ungrouped rows manually.
-3. **Baseline Poisoning:** When an erroneous spike is not isolated, it corrupts the consumer’s rolling historical average, causing future anomalies to slip past validation checks.
-4. **Operational & Reputational Cost:** False disconnections trigger helpdesk spikes, consumer disputes, manual bill reversals/credit notes, and avoidable escalations between DISCOM-IT and AMISP teams.
+1. **False Disconnections:** One wrong cumulative register jump or unmapped meter swap can wipe out a consumer's balance overnight and cut power.
+2. **Noisy Outsort Lists:** Simple static thresholds flag thousands of accounts at once during peak summer days without checking whether nearby meters also spiked.
+3. **Polluted Baselines:** If a faulty spike isn't filtered out, it inflates the consumer's 30-day average and throws off future checks.
+4. **Support & Reversal Overhead:** Wrong disconnections create helpdesk tickets, manual credit-note reversals, and back-and-forth between DISCOM-IT and AMISP teams.
 
-#### Target Value
-- **For Consumers:** Protection from wrongful disconnections and sudden balance drain.
-- **For RMS / Billing Operations:** Early detection of master-data and HES sync defects *before* they impact live billing.
-- **For DISCOMs & AMISPs:** Reduced billing disputes, cleaner SLA tracking, and accurate revenue assurance.
+#### Expected Benefit
+- **Consumers:** Fewer wrongful disconnections and sudden balance drops.
+- **Billing & QA Teams:** Master-data and HES sync issues caught *before* wallet deduction.
+- **DISCOMs & AMISPs:** Fewer billing disputes and clearer ownership of field vs. system errors.
 
-### 3. Goals & Success Metrics (KPIs)
+### 3. Target Metrics
 
-| Metric | Target | Measurement Method |
+| Metric | Target | How It Is Measured |
 | --- | --- | --- |
-| **False Disconnection Prevention Rate** | Greater than 95% | % of invalid high-consumption reads intercepted before RCDC trigger |
-| **Auto-Resolution / Pass-Through Rate** | Greater than 85% | % of daily reads validated or auto-estimated without human intervention |
-| **False Alarm Rate (Precision on Genuine Spikes)** | Less than 5% | % of legitimate high-usage days mistakenly held for manual review |
-| **Batch Processing Throughput** | Up to 10 lakh reads in under 15 minutes | End-to-end validation runtime on standard CPU infrastructure |
-| **Audit Traceability** | 100% | Every held, estimated, or edited read logged with reason code and raw read preserved |
+| **False RCDC Prevention** | > 95% | % of invalid high-usage reads caught before RCDC fires |
+| **Auto-Pass / Auto-Estimate Rate** | > 85% | % of daily reads handled without manual review |
+| **False Flag Rate** | < 5% | % of genuine high-usage days wrongly held |
+| **Batch Runtime** | 10 lakh reads in < 15 min | End-to-end daily batch run on standard CPU servers |
+| **Audit Trail** | 100% | Raw read kept intact; every hold/estimate logged with reason code |
 
 ### 4. Scope
 
-- **In-Scope:** Daily cumulative and interval kWh ingestion prior to RMS deduction; Layer 1 deterministic rules; Layer 2 ML anomaly classification; Layer 3 fail-safe hold & provisional estimation with true-up tracking; Layer 4 root-cause triage output.
-- **Out-of-Scope (Phase 1):** Direct modification of physical meter firmware or HES polling schedules; automated execution of RCDC commands (RMS retains execution control); automated field-crew dispatch integration (Phase 2).
+- **In Scope:** Daily cumulative/interval kWh validation before RMS deduction; Layer 1 rule checks; Layer 2 anomaly scoring with DT peer context; provisional estimation with true-up tracking; grouped exception output.
+- **Out of Scope (Phase 1):** Changing meter firmware or HES polling schedules; executing RCDC commands directly (RMS keeps control); automatic field-crew ticket dispatch (Phase 2).
 
-### 5. System Architecture & Processing Flow
+### 5. Validation Flow
 
 <figure class="diagram-card">
-  <img src="{{ '/assets/diagrams/vee-gatekeeper-pipeline.svg' | relative_url }}" alt="4-Stage Pre-Billing VEE Gatekeeper and ML Anomaly Detection Architecture" loading="lazy">
-  <figcaption>Sequential 4-stage pipeline isolating corrupted reads and applying safe provisional estimates prior to RMS daily wallet deduction.</figcaption>
+  <img src="{{ '/assets/diagrams/vee-gatekeeper-pipeline.svg' | relative_url }}" alt="4-Stage Pre-Billing VEE Validation Flow" loading="lazy">
+  <figcaption>4-stage validation flow checking incoming reads and applying provisional estimates before RMS wallet deduction.</figcaption>
 </figure>
 
-1. **Stage 1 — Ingestion & Context Enrichment:** Combines raw daily meter reads from HES/MDM with RMS Master Data (`SANCTIONED_LOAD_KW`, `METER_NO`, `INSTALL_DATE`, `INITIAL_READ`, `TARIFF_CATEGORY`, `DT_ID`) and historical validated consumption.
-2. **Stage 2 — Layer 1 Deterministic Rule Engine (Hard Checks):** Immediately intercepts physically impossible or master-data-conflicting reads (Zero ML overhead).
-3. **Stage 3 — Layer 2 ML Anomaly Classifier (Grey-Area Checks):** Evaluates reads that pass hard checks but deviate sharply from baseline against consumer history, communication gaps, and Distribution Transformer (DT) peer behavior.
-4. **Stage 4 — Decision Gate, Auto-Estimation & Triage Routing:** Forwards `VALIDATED` reads to RMS; quarantines `HELD_ESTIMATED` reads, supplies safe provisional estimates, and routes exceptions to the root-cause triage queue.
+1. **Stage 1 — Data Prep:** Joins raw HES/MDM reads with RMS master data (`SANCTIONED_LOAD_KW`, `METER_NO`, `INSTALL_DATE`, `INITIAL_READ`, `TARIFF_CATEGORY`, `DT_ID`) and past validated usage.
+2. **Stage 2 — Layer 1 Hard Rules:** Catches physically impossible reads and master-data conflicts right away.
+3. **Stage 3 — Layer 2 Peer & Anomaly Check:** Checks grey-area spikes (>2.5x average) against the consumer's history, comms gaps, and Distribution Transformer (DT) peer usage.
+4. **Stage 4 — Decision, Estimation & Triage:** Sends `VALIDATED` reads to RMS; holds `HELD_ESTIMATED` reads, passes a provisional estimate, and groups exceptions by root cause.
 
 ### 6. Functional Requirements
 
-#### FR-1: Deterministic Hard-Rule Validation (Layer 1)
+#### FR-1: Layer 1 Deterministic Rules
 
 | Rule ID | Check Name | Condition / Logic | Action |
 | --- | --- | --- | --- |
 | **VEE-01** | **Physical Load Cap** | `Daily_kWh` exceeds `Sanctioned_Load_kW * 24 * 0.90` | Hold & Flag (`EXCEEDS_PHYSICAL_CAP`) |
-| **VEE-02** | **Negative Consumption** | `Current_Read` is less than `Last_Validated_Read` (excluding Net-Metering/Solar consumers) | Hold & Flag (`NEGATIVE_CONSUMPTION`) |
-| **VEE-03** | **Meter-Swap Window** | Active `METER_NO` changed within the last 3 days AND consumption jumps >2.5x baseline OR initial read mismatches | Hold & Flag (`METER_SWAP_MISMATCH`) |
-| **VEE-04** | **Stuck / Frozen Meter** | `Daily_kWh == 0` for 3 or more consecutive days while DT peer meters are active | Flag (`STUCK_METER_SUSPECT`) |
-| **VEE-05** | **Catch-Up Dump Detection** | `Days_Since_Last_Valid_Read > 1` AND `Daily_kWh > 2x` normal daily average | Hold & Route for Proration (`COMMS_CATCHUP_SPIKE`) |
+| **VEE-02** | **Negative Consumption** | `Current_Read` < `Last_Validated_Read` (excluding Solar Net-Metering) | Hold & Flag (`NEGATIVE_CONSUMPTION`) |
+| **VEE-03** | **Meter-Swap Window** | Active `METER_NO` changed within 3 days AND jump >2.5x baseline OR initial read mismatch | Hold & Flag (`METER_SWAP_MISMATCH`) |
+| **VEE-04** | **Stuck / Frozen Meter** | `Daily_kWh == 0` for 3+ consecutive days while DT peers are active | Flag (`STUCK_METER_SUSPECT`) |
+| **VEE-05** | **Comms Catch-Up Dump** | `Days_Since_Last_Valid_Read > 1` AND `Daily_kWh > 2x` normal daily average | Hold & Prorate (`COMMS_CATCHUP_SPIKE`) |
 
-#### FR-2: ML Anomaly Classification (Layer 2)
-For reads passing Layer 1 but exceeding soft thresholds (>2.5x 30-day rolling mean or z-score >3.0), classify as `GENUINE_SPIKE` or `ANOMALY_FAULT` using consumer rolling features (`avg_7d_kwh`, `avg_30d_kwh`, `std_30d_kwh`, `max_90d_kwh`, `sanctioned_load_utilization_pct`), spatial peer context (`dt_peer_median_ratio`), communication context (`hours_since_last_frame`, `missed_days_count`, `recent_meter_swap_flag`), and calendar features (`day_of_week`, `is_weekend`, `is_holiday`), outputting human-readable explanations.
+#### FR-2: Layer 2 Peer & Anomaly Check
+Reads that pass Layer 1 but exceed soft limits (>2.5x 30-day average or z-score >3.0) are classified as `GENUINE_SPIKE` or `ANOMALY_FAULT` using rolling history (`avg_7d_kwh`, `avg_30d_kwh`, `std_30d_kwh`, `max_90d_kwh`, `sanctioned_load_utilization_pct`), transformer peer usage (`dt_peer_median_ratio`), comms gap flags (`hours_since_last_frame`, `missed_days_count`, `recent_meter_swap_flag`), and calendar flags (`day_of_week`, `is_weekend`, `is_holiday`), along with a plain-text reason.
 
-#### FR-3: Fail-Safe Hold & Provisional Auto-Estimation (Layer 3)
-Quarantined (`HELD`) reads bypass wallet deduction and compute a provisional estimate via: (1) Tier 1 Like-Day Historical Average, (2) Tier 2 Consumer 14-day validated median scaled by DT peer ratio, or (3) Tier 3 Tariff-category & sanctioned-load peer average, tagged `BILLING_BASIS = ESTIMATED` for automated true-up upon next verified read.
+#### FR-3: Provisional Estimation
+Held reads skip wallet deduction for the raw amount and instead use a provisional estimate: (1) Tier 1 Like-Day Average, (2) Tier 2 14-day validated median scaled by DT peer ratio, or (3) Tier 3 Tariff-category & load peer average, tagged `BILLING_BASIS = ESTIMATED` for true-up when the next valid read arrives.
 
-#### FR-4 & FR-5: Audit Trail Hygiene & Exception Triage
-Raw HES readings remain immutable; `HELD` / `ANOMALY_FAULT` records are excluded from future 7d/30d baselines; exceptions aggregate by root cause with `PREVENTED_OVERCHARGE_INR` and `HIGH / MEDIUM / LOW` disconnection risk.
+#### FR-4 & FR-5: Audit Trail & Exception Grouping
+Raw HES readings stay unmodified; `HELD` / `ANOMALY_FAULT` dates are excluded from future 7d/30d baselines; exceptions are grouped by reason code with `PREVENTED_OVERCHARGE_INR` and `HIGH / MEDIUM / LOW` disconnection risk.
 
-### 7. Core Data Schema
+### 7. Data Fields
 
-- **Input Schema:** `CONSUMER_ID`, `METER_NO`, `DT_ID`, `FEEDER_ID`, `BILLING_DATE`, `TARIFF_CATEGORY`, `SANCTIONED_LOAD_KW`, `MF`, `IS_SOLAR_NET_METER`, `METER_INSTALL_DATE`, `INITIAL_READ_KWH`, `RAW_CURRENT_READ_KWH`, `LAST_VALIDATED_READ_KWH`, `LAST_VALIDATED_DATE`, `RAW_DELTA_KWH`, `CURRENT_WALLET_BALANCE_INR`, `AVG_DAILY_TARIFF_RATE_INR`.
-- **Output Schema:** `CONSUMER_ID`, `BILLING_DATE`, `RAW_DELTA_KWH`, `VEE_STATUS`, `TRIGGERED_LAYER`, `REASON_CODE`, `ANOMALY_SCORE`, `FINAL_BILLABLE_KWH`, `PREVENTED_OVERCHARGE_INR`, `DISCONNECTION_PREVENTED_FLAG`.
+- **Inputs:** `CONSUMER_ID`, `METER_NO`, `DT_ID`, `FEEDER_ID`, `BILLING_DATE`, `TARIFF_CATEGORY`, `SANCTIONED_LOAD_KW`, `MF`, `IS_SOLAR_NET_METER`, `METER_INSTALL_DATE`, `INITIAL_READ_KWH`, `RAW_CURRENT_READ_KWH`, `LAST_VALIDATED_READ_KWH`, `LAST_VALIDATED_DATE`, `RAW_DELTA_KWH`, `CURRENT_WALLET_BALANCE_INR`, `AVG_DAILY_TARIFF_RATE_INR`.
+- **Outputs:** `CONSUMER_ID`, `BILLING_DATE`, `RAW_DELTA_KWH`, `VEE_STATUS`, `TRIGGERED_LAYER`, `REASON_CODE`, `ANOMALY_SCORE`, `FINAL_BILLABLE_KWH`, `PREVENTED_OVERCHARGE_INR`, `DISCONNECTION_PREVENTED_FLAG`.
 
-### 8. Non-Functional Requirements (NFR)
-- **Privacy & On-Prem Compatibility:** 100% local/on-premise execution (Python + SQL/Oracle/Parquet) with zero reliance on external cloud APIs.
-- **Performance:** Lightweight tabular models (LightGBM / Isolation Forest + vectorized Pandas/Polars rules) running on standard CPU servers.
-- **Configurability:** Externalized rule thresholds (`vee_config.json` / database table) tunable by business analysts without code deployments.
+### 8. Non-Functional Notes
+- **On-Premise Setup:** Designed to run locally with Python + SQL/Oracle/Parquet without external cloud calls.
+- **Performance:** Lightweight tabular scoring (LightGBM / Isolation Forest + vectorized Pandas/Polars) on standard CPU boxes.
+- **Configurability:** Rule thresholds stored in `vee_config.json` or a DB config table so BAs can tune limits without code changes.
 
-### 9. Phased Rollout Plan
-- **Phase 1 (Shadow Mode & Case Study Prototype):** Build synthetic/anonymized daily billing dataset, implement Layer 1 rules + Layer 2 ML classifier, and measure precision, recall, and prevented false disconnections offline.
-- **Phase 2 (RMS Pre-Billing Integration):** Run VEE in shadow alert mode for 30 days alongside live daily billing to validate against real helpdesk complaints.
-- **Phase 3 (Active Gatekeeping & True-Up):** Enable automated provisional estimation and root-cause triage workflows for production prepaid billing.
+### 9. Rollout Plan
+- **Phase 1 (Offline Testing):** Test Layer 1 rules + Layer 2 scoring on historical/sample billing data to check false-positive and catch rates.
+- **Phase 2 (Shadow Mode):** Run checks in parallel for 30 days alongside live billing without holding deductions, comparing flags against real helpdesk tickets.
+- **Phase 3 (Live Hold & True-Up):** Turn on provisional estimation and grouped exception queues in daily prepaid billing.
 
 <script src="{{ '/assets/js/vee-demo.js' | relative_url }}" defer></script>

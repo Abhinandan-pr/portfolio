@@ -1,15 +1,15 @@
 ---
 layout: page
-title: "Professional Portfolio & Resume"
+title: "Resume & Portfolio"
 eyebrow: "Abhinandan · Business Analyst"
-description: "Business Analyst specializing in Revenue Management Systems (RMS), Smart Metering (AMI/MDM), prepaid/postpaid billing, and end-to-end utility go-live delivery."
+description: "Business Analyst with ~2 years of experience in Revenue Management Systems (RMS), smart metering (AMI/MDM), prepaid/postpaid billing, and project analytics."
 permalink: /portfolio/
 ---
 
 <div class="hero-cta-row no-print" style="margin-bottom: 28px;">
   <a href="{{ site.data.profile.resume_pdf | relative_url }}" class="btn btn-primary" download>Download Resume (PDF)</a>
-  <button type="button" class="btn btn-secondary" onclick="window.print()">Print / Save Clean View</button>
-  <a href="mailto:{{ site.data.profile.email }}" class="btn btn-secondary">Contact via Email</a>
+  <button type="button" class="btn btn-secondary" onclick="window.print()">Print Page</button>
+  <a href="mailto:{{ site.data.profile.email }}" class="btn btn-secondary">Email Me</a>
 </div>
 
 <div class="exp-card" style="margin-bottom: 28px;">
@@ -26,7 +26,7 @@ permalink: /portfolio/
   <p style="margin:0; color: var(--ink-secondary);">{{ site.data.profile.summary }}</p>
 </div>
 
-<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Core Competencies</h2>
+<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Skills &amp; Domain Areas</h2>
 <div class="comp-grid" style="margin-bottom: 36px;">
   {% for group in site.data.profile.competencies %}
     <div class="comp-card">
@@ -40,7 +40,7 @@ permalink: /portfolio/
   {% endfor %}
 </div>
 
-<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Professional Experience</h2>
+<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Work Experience</h2>
 <div class="exp-stack" style="margin-bottom: 36px;">
   {% for job in site.data.profile.experience %}
     <article class="exp-card">
@@ -63,7 +63,7 @@ permalink: /portfolio/
   {% endfor %}
 </div>
 
-<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Technical Projects</h2>
+<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Projects</h2>
 <div class="cards-grid-2" style="margin-bottom: 36px;">
   {% for proj in site.data.profile.projects %}
     <article class="exp-card">
@@ -89,25 +89,25 @@ permalink: /portfolio/
   {% endfor %}
 </div>
 
-<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Authored Case Studies</h2>
+<h2 style="font-family: var(--font-serif); margin: 32px 0 14px;">Case Studies</h2>
 <div class="cards-grid-2" style="margin-bottom: 36px;">
   <article class="exp-card">
     <div class="exp-head">
       <div>
-        <h3 class="exp-role">The Architecture of Smart Billing: Daily ToD vs. Daily Flat Rate</h3>
-        <p class="exp-company">VoltEngine Smart Prepaid Billing Architecture · 300 Units / 2kW Profile</p>
+        <h3 class="exp-role">Prepaid Smart Billing: Daily ToD vs. Daily Flat Rate</h3>
+        <p class="exp-company">VoltEngine · 300 Units / 2kW Sample Profile</p>
       </div>
       <div class="exp-period">
-        <div>Audited Liability: ₹1,913.30</div>
+        <div>Monthly Bill: ₹1,913.30</div>
       </div>
     </div>
     <p style="color: var(--ink-secondary); margin: 0 0 14px;">
-      Two-case mathematical and architectural comparison demonstrating how daily Time-of-Day (ToD) billing
-      (₹1,914.00 deducted, ₹0.70 credit true-up) compares against daily Flat Rate deduction with monthly
-      ToD settlement (₹1,826.00 deducted, ₹87.30 debit true-up).
+      Side-by-side calculation comparing daily Time-of-Day (ToD) billing (₹1,914.00 deducted,
+      ₹0.70 credit adjustment) with daily Flat Rate deduction plus month-end ToD settlement
+      (₹1,826.00 deducted, ₹87.30 debit adjustment).
     </p>
     <div class="hero-cta-row" style="margin-bottom: 0;">
-      <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-primary btn-sm">Read Breakdown →</a>
+      <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-primary btn-sm">Read Study →</a>
       <a href="{{ '/assets/docs/Smart_Billing_Daily_ToD_vs_Flat_Rate_VoltEngine.pdf' | relative_url }}" class="btn btn-secondary btn-sm" download>Download PDF</a>
     </div>
   </article>
@@ -115,19 +115,19 @@ permalink: /portfolio/
   <article class="exp-card">
     <div class="exp-head">
       <div>
-        <h3 class="exp-role">Pre-Billing VEE Gatekeeper &amp; ML Anomaly Detection Engine</h3>
-        <p class="exp-company">Smart Metering (HES/MDM) → Prepaid RMS · BRD, PRD &amp; Live Demo</p>
+        <h3 class="exp-role">Pre-Billing VEE &amp; Anomaly Check</h3>
+        <p class="exp-company">Smart Metering (HES/MDM) → Prepaid RMS · BRD, PRD &amp; Demo</p>
       </div>
       <div class="exp-period">
-        <div>&gt;95% False RCDC Prevention</div>
+        <div>Target: &gt;95% False RCDC Blocked</div>
       </div>
     </div>
     <p style="color: var(--ink-secondary); margin: 0 0 14px;">
-      Combined BRD/PRD and live browser-based AI/ML anomaly simulator combining Layer 1 deterministic rules
-      (VEE-01 to VEE-05), DT peer-context ML classification, tiered auto-estimation, and root-cause triage queues.
+      BRD/PRD and browser prototype combining hard VEE checks (VEE-01 to VEE-05),
+      distribution transformer peer comparison, provisional estimation, and exception grouping.
     </p>
     <div class="hero-cta-row" style="margin-bottom: 0;">
-      <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-primary btn-sm">Open BRD/PRD &amp; Live ML Demo →</a>
+      <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-primary btn-sm">Open BRD/PRD &amp; Demo →</a>
     </div>
   </article>
 </div>

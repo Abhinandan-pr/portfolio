@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Education & Certifications"
-eyebrow: "Portfolio · Credentials"
-description: "Academic foundation in Finance and Chemistry paired with PMI project management and Google Data Analytics credentials."
+eyebrow: "Portfolio · Education"
+description: "MBA in Finance and BSc in Chemistry, alongside Google Data Analytics and PMI CAPM coursework."
 permalink: /portfolio/certifications/
 ---
 

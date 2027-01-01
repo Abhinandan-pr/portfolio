@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Technical Projects & Systems"
-eyebrow: "Portfolio · Engineering & Delivery"
-description: "Production billing automation and government utility RMS delivery backed by formal requirements and mathematical validation studies."
+title: "Projects"
+eyebrow: "Portfolio · Projects"
+description: "Billing validation tooling and RMS rollout work supported by BRD/FRD specs and tariff calculation checks."
 permalink: /portfolio/projects/
 ---
 
@@ -32,7 +32,7 @@ permalink: /portfolio/projects/
 </div>
 
 <div class="hero-cta-row" style="margin-top: 32px;">
-  <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-primary">VoltEngine Study: Daily ToD vs. Daily Flat Rate →</a>
+  <a href="{{ '/case-studies/daily-tod-vs-flat-rate-smart-billing/' | relative_url }}" class="btn btn-primary">VoltEngine Note: Daily ToD vs. Flat Rate →</a>
   <a href="{{ '/assets/docs/Smart_Billing_Daily_ToD_vs_Flat_Rate_VoltEngine.pdf' | relative_url }}" class="btn btn-secondary" download>Download Breakdown (PDF)</a>
-  <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-secondary">VEE Gatekeeper BRD/PRD &amp; ML Demo →</a>
+  <a href="{{ '/case-studies/pre-billing-vee-gatekeeper/' | relative_url }}" class="btn btn-secondary">Pre-Billing VEE BRD/PRD &amp; Demo →</a>
 </div>

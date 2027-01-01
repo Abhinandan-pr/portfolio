@@ -338,7 +338,7 @@
     getEl('vee-out-final-kwh').textContent = d.FINAL_BILLABLE_KWH.toFixed(2) + ' kWh (₹' + m.finalChargeInr.toFixed(2) + ')';
     getEl('vee-out-method').textContent = d.ESTIMATION_METHOD;
     getEl('vee-out-saved').textContent = '₹' + d.PREVENTED_OVERCHARGE_INR.toFixed(2);
-    getEl('vee-out-rcdc').textContent = d.DISCONNECTION_PREVENTED_FLAG ? 'PREVENTED (Wallet Protected)' : (d.VEE_STATUS === 'VALIDATED' ? 'Normal Flow' : 'Not at Zero Threshold');
+    getEl('vee-out-rcdc').textContent = d.DISCONNECTION_PREVENTED_FLAG ? 'Prevented (Wallet Protected)' : (d.VEE_STATUS === 'VALIDATED' ? 'Normal Flow' : 'Above Zero Threshold');
     getEl('vee-out-explain').textContent = d.EXPLANATION;
     getEl('vee-out-json').textContent = JSON.stringify(d, null, 2);
   }

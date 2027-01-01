@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Skills & Domain Matrix"
-eyebrow: "Portfolio · Capabilities"
-description: "Core competencies spanning government utility RMS operations, prepaid/postpaid billing, SDLC delivery, and SQL/Jira analytics."
+title: "Skills & Tools"
+eyebrow: "Portfolio · Skills"
+description: "Skills across utility RMS operations, prepaid/postpaid billing, requirements and UAT, and SQL/Jira reporting."
 permalink: /portfolio/skills/
 ---
 

@@ -137,7 +137,7 @@
     input.addEventListener('input', function () {
       var q = input.value.trim().toLowerCase();
       if (!q) {
-        resultsEl.innerHTML = '<p class="search-empty">Type to search across articles, research papers, case studies, and experience.</p>';
+        resultsEl.innerHTML = '<p class="search-empty">Type to search across case studies, experience, projects, and skills.</p>';
         return;
       }
       loadIndex().then(function (items) {

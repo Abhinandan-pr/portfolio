@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Case Studies"
-eyebrow: "Authored Work"
-description: "Applied utility billing and smart metering architecture case studies, including mathematical tariff settlement analysis and an interactive Pre-Billing VEE + ML Anomaly Gatekeeper demo."
+eyebrow: "Work Samples"
+description: "Two utility billing and smart metering write-ups: a prepaid ToD vs. flat-rate tariff comparison and a pre-billing VEE validation BRD/PRD with an interactive demo."
 permalink: /case-studies/
 ---
 

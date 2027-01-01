@@ -11,11 +11,11 @@ main:
     url: "/case-studies/"
 
 footer_portfolio:
-  - title: "Full Resume & Overview"
+  - title: "Resume & Overview"
     url: "/portfolio/"
-  - title: "Experience & Impact"
+  - title: "Experience"
     url: "/portfolio/experience/"
-  - title: "VoltEngine & Projects"
+  - title: "Projects"
     url: "/portfolio/projects/"
   - title: "Skills & Certifications"
     url: "/portfolio/skills/"
@@ -25,5 +25,5 @@ footer_case_studies:
     url: "/case-studies/"
   - title: "Daily ToD vs. Daily Flat Rate"
     url: "/case-studies/daily-tod-vs-flat-rate-smart-billing/"
-  - title: "Pre-Billing VEE Gatekeeper & ML"
+  - title: "Pre-Billing VEE & Anomaly Check"
     url: "/case-studies/pre-billing-vee-gatekeeper/"

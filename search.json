@@ -13,27 +13,27 @@ layout: null
   },
   {% endfor %}
   {
-    "title": "Experience & RMS Delivery — Abhinandan",
+    "title": "Work Experience — Abhinandan",
     "url": {{ "/portfolio/experience/" | relative_url | jsonify }},
     "type": "Portfolio",
     "domain": "Fluentgrid · Mitt Arv",
-    "description": "Junior Business Analyst owning RMS modules and 1.35M+ consumer Pilot Go-Live.",
-    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Analysis"
+    "description": "Junior Business Analyst working on RMS modules and 1.35M+ consumer Pilot Go-Live.",
+    "content": "Fluentgrid Limited Patna Bihar RMS Revenue Management System UAT BRD FRD Mitt Arv Hyderabad Jira Sprint Reporting"
   },
   {
     "title": "VoltEngine Library & Utility Projects",
     "url": {{ "/portfolio/projects/" | relative_url | jsonify }},
     "type": "Portfolio",
-    "domain": "Billing Engine",
-    "description": "Automated utility billing engine handling prepaid, postpaid, and tariff slab validations.",
-    "content": "VoltEngine Library Lead Developer prepaid postpaid billing tariff validation"
+    "domain": "Billing Tool",
+    "description": "Python and SQL billing tool for testing prepaid, postpaid, and tariff slab calculations.",
+    "content": "VoltEngine Library Python SQL prepaid postpaid billing tariff validation"
   },
   {
     "title": "Skills & Education — Abhinandan",
     "url": {{ "/portfolio/skills/" | relative_url | jsonify }},
     "type": "Portfolio",
-    "domain": "Capabilities & Credentials",
+    "domain": "Skills & Education",
     "description": "BRD/FRD, UAT, RMS, Smart Metering, SQL, Jira, MBA Finance, PMI CAPM.",
-    "content": "Requirement Gathering UAT Revenue Management Systems Smart Metering Agile Waterfall SDLC Jira SQL Excel CAPM MBA"
+    "content": "BRD FRD UAT Revenue Management Systems Smart Metering Agile Waterfall SDLC Jira SQL Excel CAPM MBA"
   }
 ]

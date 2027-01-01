@@ -1,6 +1,6 @@
 <article class="content-card">
   <div class="card-meta">
-    <span class="card-domain">{{ include.item.domain | default: include.item.categories | first | default: "Utility Systems" }}</span>
+    <span class="card-domain">{{ include.item.sector | default: include.item.domain | default: include.item.categories | first | default: "Case Study" }}</span>
     {% if include.item.date %}
       <time datetime="{{ include.item.date | date_to_xmlschema }}">{{ include.item.date | date: "%b %-d, %Y" }}</time>
     {% endif %}
@@ -11,7 +11,7 @@
   <p class="card-excerpt">{{ include.item.subtitle | default: include.item.abstract | default: include.item.summary | default: include.item.description | truncate: 165 }}</p>
   <div class="card-footer">
     <a href="{{ include.item.url | relative_url }}" class="read-more-link">
-      Read analysis
+      Read case study
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
     </a>
     {% if include.item.paper_id %}
